@@ -1,0 +1,1 @@
+Placeholder for simple guide on how to record video and upload.
