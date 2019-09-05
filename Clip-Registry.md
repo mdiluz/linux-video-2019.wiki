@@ -28,7 +28,7 @@ Feel free to upload more than one clip per game, and feel free to add new games 
 | Game | Contributor | Clip Link |
 | ---- | ----------- | --------- |
 |The Witcher 3: Wild Hunt| | |
-|Elite: Dangerous| [@mdiluz](https://github.com/mdiluz) | [Mining](https://drive.google.com/file/d/1SaxIH50mGLGPei9gNYgwUpoqPxcP-NfK/view?usp=sharing) |
+|Elite: Dangerous| [@mdiluz](https://github.com/mdiluz) | [Mining](https://drive.google.com/file/d/1SaxIH50mGLGPei9gNYgwUpoqPxcP-NfK/view?usp=sharing), [FrameShift](https://drive.google.com/file/d/15QJP0ACSWJfbsleOKHFSS4Z4jNISs2M1/view?usp=sharing), [Idle](https://drive.google.com/file/d/1sWLCx3HhAOUfCNrjxSP8n4cd4InSUHKS/view?usp=sharing) |
 |Rocket League| [@liamdawe](https://github.com/LiamDawe) | re-doing it... |
 |Dota 2| | |
 |Warframe| | |
