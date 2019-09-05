@@ -21,9 +21,7 @@ I've divided the rules for submitting game videos into MUST, SHOULD and COULD se
 
 
 # Registry
-If a game is listed without a contributor, that means it's actively sought after. Feel free to jump in and help.
-
-Feel free to upload more than one clip per game, and feel free to add new games to the list
+If a game is listed without a contributor, that means it's actively sought after. Feel free to jump in and help, or even add missing games for others to pick up.
 
 *NOTE: By adding your recordings to the list below, you're implicitly giving me permission to use it in the video. All work used will be credited accordingly.*
 
