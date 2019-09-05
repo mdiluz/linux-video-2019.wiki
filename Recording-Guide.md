@@ -15,5 +15,8 @@ Once in-game settings, try and ensure you have a stable 30FPS without any tearin
 
 Then, record away! Feel free to record multiple clips. Try and find interesting game-play moments or exciting in-engine cut-scenes.
 
+#### Editing
+[Avidemux](avidemux.sourceforge.com) is a basic video editor you can use to trim your recording without having to re-encode(lose quality)
+
 #### Uploading
 Once done, you could upload to [Dropbox](https://www.dropbox.com/), [Firefox Send](https://send.firefox.com/), [Google Drive](https://drive.google.com/), [Mega](https://mega.nz/), or in a pinch, [YouTube](https://www.youtube.com/). If not using one of these, please at least ensure link is on a publicly accessible endpoint, and has minimal additional video compression.
