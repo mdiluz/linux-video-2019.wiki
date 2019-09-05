@@ -3,21 +3,21 @@ This is a live and editable wiki page tracking clips that have been contributed 
 *The deadline for clip submissions will be Friday **October 11th**. Please try and make your recordings and upload before then.* 
 
 # Submission rules 
-I've divided the rules for submitting game videos into MUST, SHOULD and COULD sections.
+I've divided the rules for submitting game videos into MUST, SHOULD and COULD sections. Please note that all included work will be credited to the contributor.
 
 ### Games
-* MUST be Native on Linux, or at least Silver on ProtonDB or equivalent (see [here](https://wiki.winehq.org/AppDB_Rating_Definitions))
-* MUST be playable at a stable 30fps at least
+* MUST run Native on Linux, or at least Silver on ProtonDB or equivalent (see [here](https://wiki.winehq.org/AppDB_Rating_Definitions))
+* MUST be playable at a stable 30fps
 * SHOULD be one of, or be as popular as one of, Steam's [top 1000 games](https://arstechnica.com/gaming/2018/07/steam-data-leak-reveals-precise-player-count-for-thousands-of-games/2/)
 
 ### Clips
-* MUST be recorded yourself (all work will be credited) 
+* MUST be recorded yourself
 * MUST be recorded in 1080p
 * MUST not contain game music in audio
 * MUST be between 5 and 20 seconds long
-* SHOULD be taken of an interesting or key gameplay moment
+* SHOULD be taken of an interesting or key moment in game
 * SHOULD not be prerecorded cut-scenes
-* COULD contain game soundss
+* COULD contain game sounds
 
 
 # Registry
