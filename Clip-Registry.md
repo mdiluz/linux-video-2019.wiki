@@ -32,3 +32,37 @@ Feel free to upload more than one clip per game, and feel free to add new games 
 |Rocket League| [@liamdawe](https://github.com/LiamDawe) | remind me :) |
 |Dota 2| | |
 |Warframe| | |
+|Aragami| | |
+|Beat Saber| | |
+|Dead Cells| | |
+|DiRT 4| | |
+|Dying Light| | |
+|eFootball PES 2020| | |
+|Fantasy Strike| | |
+|Google Earth VR| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
+|Grand Theft Auto V| | |
+|Hellblade: Senua's Sacrifice| | |
+|HITMAN 2| | |
+|Homefront: The Revolution| | |
+|Insurgency: Sandstorm| | |
+|Just Cause 4| | |
+|The Lab| | |
+|The Long Dark| | |
+|Metro: Last Light Redux| | |
+|METAL GEAR SOLID V: THE PHANTOM PAIN| | |
+|MORDHAU| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
+|Mortal Kombat X| | |
+|Moss| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
+|Move or Die| | |
+|No Man's Sky| | |
+|Ori and the Blind Forest| | |
+|Pavlov VR| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
+|Prey| | |
+|Project CARS 2| | |
+|Slay the Spire| | |
+|Space Pirate Trainer| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
+|SUPERHOT VR| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
+|The Talos Principle VR| | |
+|Total War: THREE KINGDOMS| | |
+|Wolfenstein II: The New Colossus| | |
+|Wreckfest| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
