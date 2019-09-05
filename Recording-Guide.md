@@ -6,6 +6,8 @@ In `Settings->Output` it's advisable to set `Recording Format` to mp4, and to se
 
 A good idea is to set some hotkeys for starting and stopping recording, in `Settings->Hotkeys`.
 
-Once in game, try and ensure you have a stable 30FPS without any tearing, ideally turning on VSync.
+Once in game settings, try and ensure you have a stable 30FPS without any tearing, and ideally turn on VSync.
 
-Suggested upload locations: [Google Drive](https://drive.google.com), [Mega](https://mega.nz/), or in a pinch, [YouTube](https://www.youtube.com/). If not using one of these, please at least ensure link is on a publicly accessible endpoint, and has minimal additional video compression.
+Then, record away! Feel free to record multiple clips. Try and find interesting game-play moments, or exciting in-engine cut-scenes.
+
+Once done, you could upload to [Google Drive](https://drive.google.com), [Mega](https://mega.nz/), or in a pinch, [YouTube](https://www.youtube.com/). If not using one of these, please at least ensure link is on a publicly accessible endpoint, and has minimal additional video compression.
