@@ -29,7 +29,7 @@ Feel free to upload more than one clip per game, and feel free to add new games 
 | ---- | ----------- | --------- |
 |The Witcher 3: Wild Hunt| | |
 |Elite: Dangerous| [@mdiluz](https://github.com/mdiluz) | incoming... |
-|Rocket League| [@liamdawe](https://github.com/LiamDawe) | remind me :) |
+|Rocket League| [@liamdawe](https://github.com/LiamDawe) | https://drive.google.com/open?id=1MOVTUAopbCG02a24-LVvqFvKuI-Mknff (quality should be better when downloaded unless GDrive messed with the upload) |
 |Dota 2| | |
 |Warframe| | |
 |Aragami| | |
