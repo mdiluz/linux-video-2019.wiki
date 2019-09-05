@@ -1,5 +1,7 @@
 This is a live and editable wiki page tracking clips that have been contributed to the project. See below for a full data set of clips and download links, as well as rules for submitting clips. See the [Recording Guide](https://github.com/mdiluz/linux-video-2019/wiki/Recording-Guide) for details on how to record your games and upload the clips.
 
+*The deadline for clip submissions will be Friday **October 11th**. Please try and make your recordings and upload before then.* 
+
 # Submission rules 
 I've divided the rules for submitting game videos into MUST, SHOULD and COULD sections.
 
@@ -15,12 +17,13 @@ I've divided the rules for submitting game videos into MUST, SHOULD and COULD se
 * MUST be between 5 and 20 seconds long
 * SHOULD be taken of an interesting or key gameplay moment
 * SHOULD not be prerecorded cut-scenes
-* COULD contain game sound
+* COULD contain game soundss
+
 
 # Registry
 If a game is listed without a contributor, that means it's actively sought after. Feel free to jump in and help.
 
-Feel free to upload more than one clip per game.
+Feel free to upload more than one clip per game, and feel free to add new games to the list
 
 | Game | Contributor | Clip Link |
 | ---- | ----------- | --------- |
