@@ -2,7 +2,7 @@ I'd recommend recording clips with [OBS](https://obsproject.com/), but other too
 
 In `Settings->Video` ensure both the `Canvas` and `Scaled` resolution settings are set to `1920x1080`, and that `FPS` is set to `30`.
 
-In `Settings->Output` it's advisable to set `Recording Format` to `mp4`, and to set `Recording Quality` to `High Quality`. These are short clips, so try and keep the file size under 50mb.
+In `Settings->Output` it's advisable to set `Recording Format` to `mp4`, and to set `Recording Quality` to `High Quality`. These are short clips, but try and keep the file size under 50mb.
 
 A good idea is to set some hotkeys for starting and stopping recording, in `Settings->Hotkeys`.
 
