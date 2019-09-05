@@ -1,4 +1,4 @@
-This is a live and editable wiki page tracking clips that have been contributed to the project. See below for a full data set of clips and download links, as well as rules for submitting clips. See the [Recording Guide](https://github.com/mdiluz/linux-video-2019/wiki/Recording-Guide) for details on how to record your games.
+This is a live and editable wiki page tracking clips that have been contributed to the project. See below for a full data set of clips and download links, as well as rules for submitting clips. See the [Recording Guide](https://github.com/mdiluz/linux-video-2019/wiki/Recording-Guide) for details on how to record your games and upload the clips.
 
 # Submission rules 
 I've divided the rules for submitting game videos into MUST, SHOULD and COULD sections.
@@ -21,8 +21,6 @@ I've divided the rules for submitting game videos into MUST, SHOULD and COULD se
 If a game is listed without a contributor, that means it's actively sought after. Feel free to jump in and help.
 
 Feel free to upload more than one clip per game.
-
-Suggested upload locations: [Google Drive](https://drive.google.com), [YouTube](https://www.youtube.com/), [Mega](https://mega.nz/). If not using one of these, please at least ensure link is on a publicly accessible endpoint.
 
 | Game | Contributor | Clip Link |
 | ---- | ----------- | --------- |
