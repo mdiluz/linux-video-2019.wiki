@@ -10,4 +10,4 @@ Once in game settings, try and ensure you have a stable 30FPS without any tearin
 
 Then, record away! Feel free to record multiple clips. Try and find interesting game-play moments, or exciting in-engine cut-scenes.
 
-Once done, you could upload to [Google Drive](https://drive.google.com), [Mega](https://mega.nz/), or in a pinch, [YouTube](https://www.youtube.com/). If not using one of these, please at least ensure link is on a publicly accessible endpoint, and has minimal additional video compression.
+Once done, you could upload to [Dropbox](https://www.dropbox.com/), [Firefox Send](https://send.firefox.com/), [Google Drive](https://drive.google.com/), [Mega](https://mega.nz/), or in a pinch, [YouTube](https://www.youtube.com/). If not using one of these, please at least ensure link is on a publicly accessible endpoint, and has minimal additional video compression.
