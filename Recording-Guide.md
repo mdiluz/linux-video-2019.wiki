@@ -3,3 +3,7 @@ I'd recommend recording clips with [OBS](https://obsproject.com/), but other too
 In `Settings->Video` ensure both the `Canvas` and `Scaled` resolution settings are set to `1920x1080`, and that `FPS` is set to `30`.
 
 In `Settings->Output` it's advisable to set `Recording Format` to mp4, and `Recording Format` is set to `Indistinguishable Quality`.
+
+A good idea is to set some hotkeys for starting and stopping recording, in `Settings->Hotkeys`.
+
+Once in game, try and ensure you have a stable 30FPS without any tearing, ideally turning on VSync.
