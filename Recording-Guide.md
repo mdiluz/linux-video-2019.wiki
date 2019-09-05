@@ -7,3 +7,5 @@ In `Settings->Output` it's advisable to set `Recording Format` to mp4, and `Reco
 A good idea is to set some hotkeys for starting and stopping recording, in `Settings->Hotkeys`.
 
 Once in game, try and ensure you have a stable 30FPS without any tearing, ideally turning on VSync.
+
+Suggested upload locations: [Google Drive](https://drive.google.com), [Mega](https://mega.nz/), or in a pinch, [YouTube](https://www.youtube.com/). If not using one of these, please at least ensure link is on a publicly accessible endpoint.
