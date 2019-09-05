@@ -27,3 +27,5 @@ Feel free to upload more than one clip per game.
 |The Witcher 3: Wild Hunt| | |
 |Elite: Dangerous| [@mdiluz](https://github.com/mdiluz) | incoming... |
 |Rocket League| | |
+|Dota 2| | |
+|Warframe| | |
