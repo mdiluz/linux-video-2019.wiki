@@ -27,30 +27,24 @@ Feel free to upload more than one clip per game, and feel free to add new games 
 
 | Game | Contributor | Clip Link |
 | ---- | ----------- | --------- |
-|The Witcher 3: Wild Hunt| | |
-|Elite: Dangerous| [@mdiluz](https://github.com/mdiluz) | [Mining](https://drive.google.com/file/d/1SaxIH50mGLGPei9gNYgwUpoqPxcP-NfK/view?usp=sharing), [FrameShift](https://drive.google.com/file/d/15QJP0ACSWJfbsleOKHFSS4Z4jNISs2M1/view?usp=sharing), [Idle](https://drive.google.com/file/d/1sWLCx3HhAOUfCNrjxSP8n4cd4InSUHKS/view?usp=sharing) |
-|Rocket League| [@liamdawe](https://github.com/LiamDawe) | re-doing it... |
-|Dota 2| | |
-|Warframe| | |
 |Aragami| | |
 |Beat Saber| | |
 |Dead Cells| | |
 |DiRT 4| | |
+|Dota 2| | |
 |Dying Light| | |
-|eFootball PES 2020| | |
+|Elite: Dangerous| [@mdiluz](https://github.com/mdiluz) | [Mining](https://drive.google.com/file/d/1SaxIH50mGLGPei9gNYgwUpoqPxcP-NfK/view?usp=sharing), [FrameShift](https://drive.google.com/file/d/15QJP0ACSWJfbsleOKHFSS4Z4jNISs2M1/view?usp=sharing), [Idle](https://drive.google.com/file/d/1sWLCx3HhAOUfCNrjxSP8n4cd4InSUHKS/view?usp=sharing) |
 |Fantasy Strike| | |
 |Google Earth VR| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
 |Grand Theft Auto V| | |
-|Hellblade: Senua's Sacrifice| | |
 |HITMAN 2| | |
+|Hellblade: Senua's Sacrifice| | |
 |Homefront: The Revolution| | |
 |Insurgency: Sandstorm| | |
 |Just Cause 4| | |
-|The Lab| | |
-|The Long Dark| | |
-|Metro: Last Light Redux| | |
 |METAL GEAR SOLID V: THE PHANTOM PAIN| | |
 |MORDHAU| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
+|Metro: Last Light Redux| | |
 |Mortal Kombat X| | |
 |Moss| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
 |Move or Die| | |
@@ -59,10 +53,16 @@ Feel free to upload more than one clip per game, and feel free to add new games 
 |Pavlov VR| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
 |Prey| | |
 |Project CARS 2| | |
+|Rocket League| [@liamdawe](https://github.com/LiamDawe) | re-doing it... |
+|SUPERHOT VR| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
 |Slay the Spire| | |
 |Space Pirate Trainer| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
-|SUPERHOT VR| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
+|The Lab| | |
+|The Long Dark| | |
 |The Talos Principle VR| | |
+|The Witcher 3: Wild Hunt| | |
 |Total War: THREE KINGDOMS| | |
+|Warframe| | |
 |Wolfenstein II: The New Colossus| | |
 |Wreckfest| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
+|eFootball PES 2020| | |
