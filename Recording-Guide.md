@@ -19,4 +19,4 @@ Then, record away! Feel free to record multiple clips. Try and find interesting 
 [Avidemux](http://avidemux.sourceforge.net/) is a basic video editor you can use to trim your recording without having to re-encode(lose quality)
 
 #### Uploading
-Once done, you could upload to [Dropbox](https://www.dropbox.com/), [Firefox Send](https://send.firefox.com/), [Google Drive](https://drive.google.com/), [Mega](https://mega.nz/), or in a pinch, [YouTube](https://www.youtube.com/). If not using one of these, please at least ensure link is on a publicly accessible endpoint, and has minimal additional video compression.
+Once done, you could upload to [Dropbox](https://www.dropbox.com/), [Firefox Send](https://send.firefox.com/), [Google Drive](https://drive.google.com/), [Mega](https://mega.nz/), or in a pinch, [YouTube](https://www.youtube.com/). If not using one of these, please at least ensure link is on a publicly accessible endpoint, will persist for at least a week, and has minimal additional video compression.
