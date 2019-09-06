@@ -29,7 +29,7 @@ If a game is listed without a contributor, that means it's actively sought after
 | ---- | ----------- | --------- |
 |Aragami| | |
 |Beat Saber| | |
-|Brawlout| [@mimattr](https://github.com/mimattr) | Expires **September 13** ([Firefox Send](https://send.firefox.com/download/dcda969c4d5b8a93/#2JxA_IR8ZN-_kMLHHNb-Hg)) |
+|Brawlout| [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/dcda969c4d5b8a93/#2JxA_IR8ZN-_kMLHHNb-Hg) (Expires **September 13**) |
 |Dead Cells| | |
 |Deep Rock Galactic| | |
 |DiRT 4| | |
@@ -39,18 +39,18 @@ If a game is listed without a contributor, that means it's actively sought after
 |eFootball PES 2020| | |
 |Elite: Dangerous| [@mdiluz](https://github.com/mdiluz) | [Mining](https://drive.google.com/file/d/1SaxIH50mGLGPei9gNYgwUpoqPxcP-NfK/view?usp=sharing), [FrameShift](https://drive.google.com/file/d/15QJP0ACSWJfbsleOKHFSS4Z4jNISs2M1/view?usp=sharing), [Idle](https://drive.google.com/file/d/1sWLCx3HhAOUfCNrjxSP8n4cd4InSUHKS/view?usp=sharing) |
 |Fantasy Strike| | |
-|Farm Together| [@mimattr](https://github.com/mimattr) | Expires **September 13** ([Firefox Send](https://send.firefox.com/download/d082c910cff92b55/#yQFlFHSwrNZ50KgnyrUM3w)) |
+|Farm Together| [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d082c910cff92b55/#yQFlFHSwrNZ50KgnyrUM3w) (Expires **September 13**) |
 |Google Earth VR| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
 |Grand Theft Auto V| | |
-|GRIP: Combat Racing| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
-|HITMAN 2| | |
+|GRIP: Combat Racing| [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/7f3caeae1a1a1dd8/#TjUWcWWdotqlyWZ8OEQXmg) (Expires **September 13**) |
 |Hellblade: Senua's Sacrifice| | |
+|HITMAN 2| | |
 |Homefront: The Revolution| | |
 |Insurgency: Sandstorm| | |
 |Just Cause 4| | |
 |METAL GEAR SOLID V: THE PHANTOM PAIN| | |
-|MORDHAU| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
 |Metro: Last Light Redux| | |
+|MORDHAU| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
 |Mortal Kombat X| | |
 |Moss| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
 |Move or Die| | |
@@ -61,12 +61,12 @@ If a game is listed without a contributor, that means it's actively sought after
 |Prey| | |
 |Project CARS 2| | |
 |RiME| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
-|Rocket League| [@liamdawe](https://github.com/LiamDawe) | https://drive.google.com/open?id=1sdotqV1Dy6Q5Fo7apn0S-rPlUYaWf2rl |
-|SUPERHOT VR| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
+|Rocket League| [@liamdawe](https://github.com/LiamDawe) | [Google Drive](https://drive.google.com/open?id=1sdotqV1Dy6Q5Fo7apn0S-rPlUYaWf2rl) |
 |Slay the Spire| | |
 |Space Pirate Trainer| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
 |Spyro Reignited Trilogy| | |
 |Sunset Overdrive| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
+|SUPERHOT VR| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
 |The Lab| | |
 |The Long Dark| | |
 |The Talos Principle VR| | |
