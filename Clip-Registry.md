@@ -61,7 +61,7 @@ If a game is listed without a contributor, that means it's actively sought after
 |Prey| | |
 |Project CARS 2| | |
 |RiME| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
-|Rocket League| [@liamdawe](https://github.com/LiamDawe) | re-doing it... |
+|Rocket League| [@liamdawe](https://github.com/LiamDawe) | https://drive.google.com/open?id=1sdotqV1Dy6Q5Fo7apn0S-rPlUYaWf2rl |
 |SUPERHOT VR| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
 |Slay the Spire| | |
 |Space Pirate Trainer| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
