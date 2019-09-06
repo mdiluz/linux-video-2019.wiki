@@ -75,4 +75,4 @@ If a game is listed without a contributor, that means it's actively sought after
 |Two Point Hospital| | |
 |Warframe| | |
 |Wolfenstein II: The New Colossus| | |
-|Wreckfest| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
+|Wreckfest| [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/0742151dd770fb1e/#l0gWI_0AMxs0qIL2LG_v7g) (Expires **September 13**) |
