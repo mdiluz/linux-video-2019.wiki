@@ -25,7 +25,7 @@ If a game is listed without a contributor, that means it's actively sought after
 
 *NOTE: By adding your recordings to the list below, you're implicitly giving me permission to use it in the video. All work used will be credited accordingly.*
 
-| Game | Contributor | Clip Link |
+| Game | Contributor | Clip Link(s) |
 | ---- | ----------- | --------- |
 |Aragami| | |
 |Beat Saber| | |
