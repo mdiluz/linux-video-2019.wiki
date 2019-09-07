@@ -50,7 +50,7 @@ If a game is listed without a contributor, that means it's actively sought after
 |Just Cause 4| | |
 |METAL GEAR SOLID V: THE PHANTOM PAIN| | |
 |Metro: Last Light Redux| | |
-|Monster Hunter: World|[@Emanem](https://github.com/Emanem) | ETA: September 15 |
+|Monster Hunter: World|[@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/7110f174bf3d7160/#KJybc8bdv4jyma9CfGdDSA) (Expires the 14th of September) |
 |MORDHAU| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
 |Mortal Kombat X| | |
 |Moss| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
@@ -63,7 +63,7 @@ If a game is listed without a contributor, that means it's actively sought after
 |Project CARS 2| | |
 |RiME| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
 |Rocket League| [@liamdawe](https://github.com/LiamDawe) | [Google Drive](https://drive.google.com/open?id=1sdotqV1Dy6Q5Fo7apn0S-rPlUYaWf2rl) |
-|Sekiro: Shadows Die Twice|[@Emanem](https://github.com/Emanem) | ETA: September 15 |
+|Sekiro: Shadows Die Twice|[@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/c0cca7d1582b0435/#m7mpwoSbIVHXL5Lq7_mfSw) (Expires the 14th of September) |
 |Slay the Spire| | |
 |Space Pirate Trainer| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
 |Spyro Reignited Trilogy| | |
@@ -71,7 +71,7 @@ If a game is listed without a contributor, that means it's actively sought after
 |SUPERHOT VR| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
 |The Lab| | |
 |The Long Dark| | |
-|The Surge|[@Emanem](https://github.com/Emanem) | ETA: September 15 |
+|The Surge|[@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/020a602a3644f238/#Z4UTNd04QblwYY_U4mEuXw) (Expires the 14th of September) |
 |The Talos Principle VR| | |
 |The Witcher 3: Wild Hunt| | |
 |Total War: THREE KINGDOMS| | |
