@@ -63,7 +63,7 @@ If a game is listed without a contributor, that means it's actively sought after
 | Prey | | |
 | Project CARS 2 | | |
 | RAGE 2 | | |
-| RiME | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
+| RiME | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/25f650017cc52265/#tkfEzxLlrvOw0r9LUlMalg) (Expires **September 14**) |
 | Rocket League | [@liamdawe](https://github.com/LiamDawe) | [Google Drive](https://drive.google.com/open?id=1sdotqV1Dy6Q5Fo7apn0S-rPlUYaWf2rl) |
 | Sekiro: Shadows Die Twice | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/c0cca7d1582b0435/#m7mpwoSbIVHXL5Lq7_mfSw) (Expires **September 14**) |
 | Shotgun Farmers | | |
