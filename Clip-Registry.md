@@ -71,7 +71,7 @@ If a game is listed without a contributor, that means it's actively sought after
 | Space Pirate Trainer | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
 | Spacelords | | |
 | Spyro Reignited Trilogy | | |
-| Sunset Overdrive | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
+| Sunset Overdrive | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/c44615110a17e807/#AWX0oujEuzMGdYBVnYhbrg) (Expires **September 14**) |
 | SUPERHOT VR | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
 | The Dark Pictures Anthology: Man of Medan | | |
 | The Lab | | |
