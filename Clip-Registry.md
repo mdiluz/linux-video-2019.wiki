@@ -27,55 +27,62 @@ If a game is listed without a contributor, that means it's actively sought after
 
 | Game | Contributor | Clip Link(s) |
 | ---- | ----------- | --------- |
-|Aragami| | |
-|Beat Saber| | |
-|Brawlout| [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/dcda969c4d5b8a93/#2JxA_IR8ZN-_kMLHHNb-Hg) (Expires **September 13**) |
-|Dead Cells| | |
-|Deep Rock Galactic| | |
-|DiRT 4| | |
-|Distance| | |
-|Dota 2| | |
-|Dying Light| | |
-|eFootball PES 2020| | |
-|Elite: Dangerous| [@mdiluz](https://github.com/mdiluz) | [Mining](https://drive.google.com/file/d/1SaxIH50mGLGPei9gNYgwUpoqPxcP-NfK/view?usp=sharing), [FrameShift](https://drive.google.com/file/d/15QJP0ACSWJfbsleOKHFSS4Z4jNISs2M1/view?usp=sharing), [Idle](https://drive.google.com/file/d/1sWLCx3HhAOUfCNrjxSP8n4cd4InSUHKS/view?usp=sharing) |
-|Fantasy Strike| | |
-|Farm Together| [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d082c910cff92b55/#yQFlFHSwrNZ50KgnyrUM3w) (Expires **September 13**) |
-|Google Earth VR| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
-|Grand Theft Auto V| | |
-|GRIP: Combat Racing| [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/7f3caeae1a1a1dd8/#TjUWcWWdotqlyWZ8OEQXmg) (Expires **September 13**) |
-|Hellblade: Senua's Sacrifice| | |
-|HITMAN 2| | |
-|Homefront: The Revolution| | |
-|Insurgency: Sandstorm| | |
-|Just Cause 4| | |
-|METAL GEAR SOLID V: THE PHANTOM PAIN| | |
-|Metro: Last Light Redux| | |
-|Monster Hunter: World|[@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/7110f174bf3d7160/#KJybc8bdv4jyma9CfGdDSA) (Expires the 14th of September) |
-|MORDHAU| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
-|Mortal Kombat X| | |
-|Moss| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
-|Move or Die| | |
-|Mutant Year Zero: Road to Eden| | |
-|No Man's Sky| | |
-|Ori and the Blind Forest| | |
-|Pavlov VR| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
-|Prey| | |
-|Project CARS 2| | |
-|RiME| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
-|Rocket League| [@liamdawe](https://github.com/LiamDawe) | [Google Drive](https://drive.google.com/open?id=1sdotqV1Dy6Q5Fo7apn0S-rPlUYaWf2rl) |
-|Sekiro: Shadows Die Twice|[@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/c0cca7d1582b0435/#m7mpwoSbIVHXL5Lq7_mfSw) (Expires the 14th of September) |
-|Slay the Spire| | |
-|Space Pirate Trainer| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
-|Spyro Reignited Trilogy| | |
-|Sunset Overdrive| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
-|SUPERHOT VR| [@mimattr](https://github.com/mimattr) | ETA: September 15 |
-|The Lab| | |
-|The Long Dark| | |
-|The Surge|[@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/020a602a3644f238/#Z4UTNd04QblwYY_U4mEuXw) (Expires the 14th of September) |
-|The Talos Principle VR| | |
-|The Witcher 3: Wild Hunt| | |
-|Total War: THREE KINGDOMS| | |
-|Two Point Hospital| | |
-|Warframe| | |
-|Wolfenstein II: The New Colossus| | |
-|Wreckfest| [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/0742151dd770fb1e/#l0gWI_0AMxs0qIL2LG_v7g) (Expires **September 13**) |
+| American Truck Simulator | | |
+| Aragami | | |
+| Beat Saber | | |
+| Brawlout | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/dcda969c4d5b8a93/#2JxA_IR8ZN-_kMLHHNb-Hg) (Expires **September 13**) |
+| Dead Cells | | |
+| Deep Rock Galactic | | |
+| DiRT 4 | | |
+| Distance | | |
+| Dota 2 | | |
+| Dying Light | | |
+| eFootball PES 2020 | | |
+| Elite: Dangerous | [@mdiluz](https://github.com/mdiluz) | [Mining](https://drive.google.com/file/d/1SaxIH50mGLGPei9gNYgwUpoqPxcP-NfK/view?usp=sharing), [FrameShift](https://drive.google.com/file/d/15QJP0ACSWJfbsleOKHFSS4Z4jNISs2M1/view?usp=sharing), [Idle](https://drive.google.com/file/d/1sWLCx3HhAOUfCNrjxSP8n4cd4InSUHKS/view?usp=sharing) |
+| Fantasy Strike | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/fa97bc9a11f40899/#fWnUfobAsx8S5RVpKiGJlg) (Expires **September 14**) |
+| Farm Together | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d082c910cff92b55/#yQFlFHSwrNZ50KgnyrUM3w) (Expires **September 13**) |
+| Google Earth VR | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
+| Grand Theft Auto V | | |
+| GRIP: Combat Racing | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/7f3caeae1a1a1dd8/#TjUWcWWdotqlyWZ8OEQXmg) (Expires **September 13**) |
+| Hellblade: Senua's Sacrifice | | |
+| HITMAN 2 | | |
+| Homefront: The Revolution | | |
+| Insurgency: Sandstorm | | |
+| Just Cause 4 | | |
+| METAL GEAR SOLID V: THE PHANTOM PAIN | | |
+| Metro: Last Light Redux | | |
+| MONSTER HUNTER: WORLD | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/7110f174bf3d7160/#KJybc8bdv4jyma9CfGdDSA) (Expires **September 14**) |
+| MORDHAU | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
+| Mortal Kombat X | | |
+| Moss | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
+| Move or Die | | |
+| Mutant Year Zero: Road to Eden | | |
+| No Man's Sky | | |
+| Ori and the Blind Forest | | |
+| Pavlov VR | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
+| Prey | | |
+| Project CARS 2 | | |
+| RAGE 2 | | |
+| RiME | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
+| Rocket League | [@liamdawe](https://github.com/LiamDawe) | [Google Drive](https://drive.google.com/open?id=1sdotqV1Dy6Q5Fo7apn0S-rPlUYaWf2rl) |
+| Sekiro: Shadows Die Twice | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/c0cca7d1582b0435/#m7mpwoSbIVHXL5Lq7_mfSw) (Expires **September 14**) |
+| Shotgun Farmers | | |
+| Slay the Spire | | |
+| Space Pirate Trainer | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
+| Spacelords | | |
+| Spyro Reignited Trilogy | | |
+| Sunset Overdrive | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
+| SUPERHOT VR | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
+| The Dark Pictures Anthology: Man of Medan | | |
+| The Lab | | |
+| The Long Dark | | |
+| The Surge | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/020a602a3644f238/#Z4UTNd04QblwYY_U4mEuXw) (Expires **September 14**) |
+| The Talos Principle VR | | |
+| The Witcher 3: Wild Hunt | | |
+| Thumper | | |
+| Total War: THREE KINGDOMS | | |
+| Two Point Hospital | | |
+| Warframe | | |
+| Wolfenstein II: The New Colossus | | |
+| Wreckfest | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/0742151dd770fb1e/#l0gWI_0AMxs0qIL2LG_v7g) (Expires **September 13**) |
+| Yakuza Kiwami 2 | | |
