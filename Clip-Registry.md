@@ -52,7 +52,7 @@ If a game is listed without a contributor, that means it's actively sought after
 | METAL GEAR SOLID V: THE PHANTOM PAIN | | |
 | Metro: Last Light Redux | | |
 | MONSTER HUNTER: WORLD | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/7110f174bf3d7160/#KJybc8bdv4jyma9CfGdDSA) (Expires **September 14**) |
-| MORDHAU | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
+| MORDHAU | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d0719866bced2277/#od-rRFgzqMZo3OMlLrmpHw) (Expires **September 14**) |
 | Mortal Kombat X | | |
 | Moss | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
 | Move or Die | | |
