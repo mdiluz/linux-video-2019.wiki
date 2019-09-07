@@ -85,4 +85,4 @@ If a game is listed without a contributor, that means it's actively sought after
 | Warframe | | |
 | Wolfenstein II: The New Colossus | | |
 | Wreckfest | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/0742151dd770fb1e/#l0gWI_0AMxs0qIL2LG_v7g) (Expires **September 13**) |
-| Yakuza Kiwami 2 | | |
+| Yakuza Kiwami 2 | [@junglerobba](https://github.com/junglerobba) | [Ryuji Goda Fight](https://drive.google.com/open?id=1HscNVLzS0kiMqXr5dORMCZT4GxHTRM1H) |
