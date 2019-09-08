@@ -37,7 +37,7 @@ If a game is listed without a contributor, that means it's actively sought after
 | DiRT 4 | | |
 | Distance | | |
 | Divinity: Original Sin 2 | | |
-| Dota Underlords | | |
+| Dota Underlords |[@RickAndTired](https://github.com/RickAndTired)|[Google Drive](https://drive.google.com/open?id=1Fsnx4lZ7YkMo7FVxnKoRwuhfPru64MSC) |
 | Dying Light: The Following | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/a5086581ab971ae3/#YOWivlXlpMF5X4sLPFkw8w) (Expires **September 15**) |
 | eFootball PES 2020 | | |
 | Elite: Dangerous | [@mdiluz](https://github.com/mdiluz) | [Mining](https://drive.google.com/file/d/1SaxIH50mGLGPei9gNYgwUpoqPxcP-NfK/view?usp=sharing), [FrameShift](https://drive.google.com/file/d/15QJP0ACSWJfbsleOKHFSS4Z4jNISs2M1/view?usp=sharing), [Idle](https://drive.google.com/file/d/1sWLCx3HhAOUfCNrjxSP8n4cd4InSUHKS/view?usp=sharing) | Y |
@@ -45,7 +45,9 @@ If a game is listed without a contributor, that means it's actively sought after
 | Farm Together | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d082c910cff92b55/#yQFlFHSwrNZ50KgnyrUM3w) (Expires **September 13**) | Y |
 | Google Earth VR | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
 | Grand Theft Auto V | | |
+| GRID Autosport |[@RickAndTired](https://github.com/RickAndTired) |[Google Drive](https://drive.google.com/open?id=1V04Iuy9Spcqtd2OiyhYCKiPRwMAH7_MY) |
 | GRIP: Combat Racing | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/7f3caeae1a1a1dd8/#TjUWcWWdotqlyWZ8OEQXmg) (Expires **September 13**) | Y |
+| Guild Wars 2 |[@RickAndTired](https://github.com/RickAndTired)|[Google Drive](https://drive.google.com/open?id=1yLbFWb-i31qTpECrpg-oY_XYPx9ac5W2)|
 | Hellblade: Senua's Sacrifice | | |
 | HITMAN 2 | | |
 | Homefront: The Revolution | | |
@@ -53,6 +55,7 @@ If a game is listed without a contributor, that means it's actively sought after
 | Just Cause 4 | | |
 | METAL GEAR SOLID V: THE PHANTOM PAIN | | |
 | Metro: Last Light Redux | | |
+| Middle-earth: Shadow of Mordor |[@RickAndTired](https://github.com/RickAndTired)|[Google Drive](https://drive.google.com/open?id=1CVz3QxBYxhjzHr9s7I1zgCp7tI9-BHq4)|
 | MONSTER HUNTER: WORLD | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/7110f174bf3d7160/#KJybc8bdv4jyma9CfGdDSA) (Expires **September 14**) | Y |
 | MORDHAU | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d0719866bced2277/#od-rRFgzqMZo3OMlLrmpHw) (Expires **September 14**) | Y |
 | Mortal Kombat X | | |
@@ -60,6 +63,7 @@ If a game is listed without a contributor, that means it's actively sought after
 | Move or Die | | |
 | Mutant Year Zero: Road to Eden | | |
 | No Man's Sky | | |
+| OlliOlli |[@RickAndTired](https://github.com/RickAndTired)|[Google Drive](https://drive.google.com/open?id=1VdKJwaahjhDdDUsIRfKUDeKQR786Y8eZ)|
 | Ori and the Blind Forest | | |
 | Path of Exile | | |
 | Pavlov VR | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
