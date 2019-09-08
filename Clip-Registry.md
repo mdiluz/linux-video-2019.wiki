@@ -67,6 +67,7 @@ If a game is listed without a contributor, that means it's actively sought after
 | Rocket League | [@liamdawe](https://github.com/LiamDawe) | [Google Drive](https://drive.google.com/open?id=1sdotqV1Dy6Q5Fo7apn0S-rPlUYaWf2rl) | Y |
 | Sekiro: Shadows Die Twice | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/c0cca7d1582b0435/#m7mpwoSbIVHXL5Lq7_mfSw) (Expires **September 14**) | Y |
 | Shotgun Farmers | | |
+| Sid Meier’s Civilization® VI | | |
 | Slay the Spire | | |
 | Space Pirate Trainer | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
 | Spacelords | | |
