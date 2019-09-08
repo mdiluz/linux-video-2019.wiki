@@ -14,10 +14,11 @@ I've divided the rules for submitting game videos into MUST, SHOULD and COULD se
 * MUST be recorded yourself
 * MUST be recorded in 1080p
 * MUST not contain game music in audio
+* MUST not contain a visible external HUD (eg. DXVK HUD, or Steam FPS counter)
 * SHOULD be between 10 and 30 seconds long
 * SHOULD be taken of an interesting or key moment in game
 * SHOULD not be prerecorded cut-scenes
-* COULD contain game sounds
+* SHOULD contain game sounds
 
 
 # Registry
