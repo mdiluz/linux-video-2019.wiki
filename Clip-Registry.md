@@ -36,8 +36,9 @@ If a game is listed without a contributor, that means it's actively sought after
 | Deep Rock Galactic | | |
 | DiRT 4 | | |
 | Distance | | |
-| Dota 2 | | |
-| Dying Light | | |
+| Divinity: Original Sin 2 | | |
+| Dota Underlords | | |
+| Dying Light: The Following | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/a5086581ab971ae3/#YOWivlXlpMF5X4sLPFkw8w) (Expires **September 15**) |
 | eFootball PES 2020 | | |
 | Elite: Dangerous | [@mdiluz](https://github.com/mdiluz) | [Mining](https://drive.google.com/file/d/1SaxIH50mGLGPei9gNYgwUpoqPxcP-NfK/view?usp=sharing), [FrameShift](https://drive.google.com/file/d/15QJP0ACSWJfbsleOKHFSS4Z4jNISs2M1/view?usp=sharing), [Idle](https://drive.google.com/file/d/1sWLCx3HhAOUfCNrjxSP8n4cd4InSUHKS/view?usp=sharing) | Y |
 | Fantasy Strike | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/fa97bc9a11f40899/#fWnUfobAsx8S5RVpKiGJlg) (Expires **September 14**) | Y |
@@ -60,6 +61,7 @@ If a game is listed without a contributor, that means it's actively sought after
 | Mutant Year Zero: Road to Eden | | |
 | No Man's Sky | | |
 | Ori and the Blind Forest | | |
+| Path of Exile | | |
 | Pavlov VR | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
 | Prey | | |
 | Project CARS 2 | | |
@@ -68,7 +70,7 @@ If a game is listed without a contributor, that means it's actively sought after
 | Rocket League | [@liamdawe](https://github.com/LiamDawe) | [Google Drive](https://drive.google.com/open?id=1sdotqV1Dy6Q5Fo7apn0S-rPlUYaWf2rl) | Y |
 | Sekiro: Shadows Die Twice | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/c0cca7d1582b0435/#m7mpwoSbIVHXL5Lq7_mfSw) (Expires **September 14**) | Y |
 | Shotgun Farmers | | |
-| Sid Meier’s Civilization® VI | | |
+| Sid Meier’s Civilization VI | | |
 | Slay the Spire | | |
 | Space Pirate Trainer | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
 | Spacelords | | |
@@ -84,6 +86,7 @@ If a game is listed without a contributor, that means it's actively sought after
 | Thumper | | |
 | Total War: THREE KINGDOMS | | |
 | Two Point Hospital | | |
+| War Thunder | | |
 | Warframe | | |
 | Wolfenstein II: The New Colossus | | |
 | Wreckfest | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/0742151dd770fb1e/#l0gWI_0AMxs0qIL2LG_v7g) (Expires **September 13**) | Y |
