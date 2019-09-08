@@ -41,7 +41,7 @@ If a game is listed without a contributor, that means it's actively sought after
 | eFootball PES 2020 | | |
 | Elite: Dangerous | [@mdiluz](https://github.com/mdiluz) | [Mining](https://drive.google.com/file/d/1SaxIH50mGLGPei9gNYgwUpoqPxcP-NfK/view?usp=sharing), [FrameShift](https://drive.google.com/file/d/15QJP0ACSWJfbsleOKHFSS4Z4jNISs2M1/view?usp=sharing), [Idle](https://drive.google.com/file/d/1sWLCx3HhAOUfCNrjxSP8n4cd4InSUHKS/view?usp=sharing) | Y |
 | Fantasy Strike | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/fa97bc9a11f40899/#fWnUfobAsx8S5RVpKiGJlg) (Expires **September 14**) | Y |
-| Farm Together | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d082c910cff92b55/#yQFlFHSwrNZ50KgnyrUM3w) (Expires **September 13**) |
+| Farm Together | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d082c910cff92b55/#yQFlFHSwrNZ50KgnyrUM3w) (Expires **September 13**) | Y |
 | Google Earth VR | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
 | Grand Theft Auto V | | |
 | GRIP: Combat Racing | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/7f3caeae1a1a1dd8/#TjUWcWWdotqlyWZ8OEQXmg) (Expires **September 13**) | Y |
@@ -53,7 +53,7 @@ If a game is listed without a contributor, that means it's actively sought after
 | METAL GEAR SOLID V: THE PHANTOM PAIN | | |
 | Metro: Last Light Redux | | |
 | MONSTER HUNTER: WORLD | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/7110f174bf3d7160/#KJybc8bdv4jyma9CfGdDSA) (Expires **September 14**) | Y |
-| MORDHAU | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d0719866bced2277/#od-rRFgzqMZo3OMlLrmpHw) (Expires **September 14**) |
+| MORDHAU | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d0719866bced2277/#od-rRFgzqMZo3OMlLrmpHw) (Expires **September 14**) | Y |
 | Mortal Kombat X | | |
 | Moss | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
 | Move or Die | | |
