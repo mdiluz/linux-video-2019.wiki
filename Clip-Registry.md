@@ -72,6 +72,9 @@ If a game is listed without a contributor, that means it's actively sought after
 | RAGE 2 | | |
 | RiME | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/25f650017cc52265/#tkfEzxLlrvOw0r9LUlMalg) (Expires **September 14**) | Y |
 | Rocket League | [@liamdawe](https://github.com/LiamDawe) | [Google Drive](https://drive.google.com/open?id=1sdotqV1Dy6Q5Fo7apn0S-rPlUYaWf2rl) | Y |
+| Rocket League |[@RickAndTired](https://github.com/RickAndTired)|[Google Drive Ceiling Shot](https://drive.google.com/open?id=1AhoZ66kFJ1UNl0Qk8PyqYZPokFs0g-c_)|
+| Rocket League |[@RickAndTired](https://github.com/RickAndTired)|[Google Drive Pinch](https://drive.google.com/open?id=1yUFGSq8nsytND4WVNaADWWQYX90boa2_)|
+| Rocket League |[@RickAndTired](https://github.com/RickAndTired)|[Google Drive Double Touch](https://drive.google.com/open?id=1NYlUzAuV5K66ajFJ44xzD7m6a-bQdg8u)|
 | Sekiro: Shadows Die Twice | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/c0cca7d1582b0435/#m7mpwoSbIVHXL5Lq7_mfSw) (Expires **September 14**) | Y |
 | Shotgun Farmers | | |
 | Sid Meier’s Civilization VI | | |
