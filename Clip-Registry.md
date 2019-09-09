@@ -36,7 +36,7 @@ If a game is listed without a contributor, that means it's actively sought after
 | Deep Rock Galactic | | |
 | DiRT 4 | | |
 | Distance | | |
-| Divinity: Original Sin 2 | | |
+| Divinity: Original Sin 2 | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1qBoBrKHvAaQ2Fq0nkwk4_otc-EqushGj)|
 | Dota Underlords |[@RickAndTired](https://github.com/RickAndTired)|[Google Drive](https://drive.google.com/open?id=1Fsnx4lZ7YkMo7FVxnKoRwuhfPru64MSC) |
 | Dying Light: The Following | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/a5086581ab971ae3/#YOWivlXlpMF5X4sLPFkw8w) (Expires **September 15**) |
 | eFootball PES 2020 | | |
