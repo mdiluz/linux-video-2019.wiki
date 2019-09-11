@@ -38,7 +38,7 @@ If a game is listed without a contributor, that means it's actively sought after
 | Distance | | |
 | Divinity: Original Sin 2 | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1qBoBrKHvAaQ2Fq0nkwk4_otc-EqushGj)| Y |
 | Dota Underlords | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1Fsnx4lZ7YkMo7FVxnKoRwuhfPru64MSC) | Y |
-| Dying Light: The Following | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/a5086581ab971ae3/#YOWivlXlpMF5X4sLPFkw8w) (Expires **September 15**) | Having issues... |
+| Dying Light: The Following | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/a5086581ab971ae3/#YOWivlXlpMF5X4sLPFkw8w) (Expires **September 15**) | Problem with link |
 | eFootball PES 2020 | | |
 | Elite: Dangerous | [@mdiluz](https://github.com/mdiluz) | [Google Drive (@mdiluz Mining)](https://drive.google.com/file/d/1SaxIH50mGLGPei9gNYgwUpoqPxcP-NfK/view?usp=sharing), [Google Drive (@mdiluz FrameShift)](https://drive.google.com/file/d/15QJP0ACSWJfbsleOKHFSS4Z4jNISs2M1/view?usp=sharing), [Google Drive (@mdiluz Idle)](https://drive.google.com/file/d/1sWLCx3HhAOUfCNrjxSP8n4cd4InSUHKS/view?usp=sharing) | Y |
 | Fallout 4 | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1BoSxeBd98A-InMZNAjtFABDI8hXnL2M1)| Y |
