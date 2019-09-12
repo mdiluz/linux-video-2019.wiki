@@ -38,9 +38,9 @@ If a game is listed without a contributor, that means it's actively sought after
 | Distance | | |
 | Divinity: Original Sin 2 | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1qBoBrKHvAaQ2Fq0nkwk4_otc-EqushGj)| Y |
 | Dota Underlords | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1Fsnx4lZ7YkMo7FVxnKoRwuhfPru64MSC) | Y |
-| Dying Light: The Following | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/a5086581ab971ae3/#YOWivlXlpMF5X4sLPFkw8w) (Expires **September 15**) | Problem with link |
+| Dying Light: The Following | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/a5086581ab971ae3/#YOWivlXlpMF5X4sLPFkw8w) (Expires **September 15**) | |
 | eFootball PES 2020 | | |
-| Elite: Dangerous | [@mdiluz](https://github.com/mdiluz) | [Google Drive (@mdiluz Mining)](https://drive.google.com/file/d/1SaxIH50mGLGPei9gNYgwUpoqPxcP-NfK/view?usp=sharing), [Google Drive (@mdiluz FrameShift)](https://drive.google.com/file/d/15QJP0ACSWJfbsleOKHFSS4Z4jNISs2M1/view?usp=sharing), [Google Drive (@mdiluz Idle)](https://drive.google.com/file/d/1sWLCx3HhAOUfCNrjxSP8n4cd4InSUHKS/view?usp=sharing) | Y |
+| Elite: Dangerous | [@mdiluz](https://github.com/mdiluz) | [Google Drive](https://drive.google.com/file/d/1SaxIH50mGLGPei9gNYgwUpoqPxcP-NfK/view?usp=sharing) (@mdiluz Mining), [Google Drive](https://drive.google.com/file/d/15QJP0ACSWJfbsleOKHFSS4Z4jNISs2M1/view?usp=sharing) (@mdiluz FrameShift), [Google Drive](https://drive.google.com/file/d/1sWLCx3HhAOUfCNrjxSP8n4cd4InSUHKS/view?usp=sharing) (@mdiluz Idle) | Y |
 | Fallout 4 | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1BoSxeBd98A-InMZNAjtFABDI8hXnL2M1)| Y |
 | Fantasy Strike | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/fa97bc9a11f40899/#fWnUfobAsx8S5RVpKiGJlg) (Expires **September 14**) | Y |
 | Farm Together | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d082c910cff92b55/#yQFlFHSwrNZ50KgnyrUM3w) (Expires **September 13**) | Y |
@@ -56,7 +56,7 @@ If a game is listed without a contributor, that means it's actively sought after
 | Just Cause 4 | | |
 | METAL GEAR SOLID V: THE PHANTOM PAIN | | |
 | Metro: Last Light Redux | | |
-| Middle-earth: Shadow of Mordor | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive] (https://drive.google.com/open?id=1CVz3QxBYxhjzHr9s7I1zgCp7tI9-BHq4) | Y |
+| Middle-earth: Shadow of Mordor | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1CVz3QxBYxhjzHr9s7I1zgCp7tI9-BHq4) | Y |
 | MONSTER HUNTER: WORLD | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/7110f174bf3d7160/#KJybc8bdv4jyma9CfGdDSA) (Expires **September 14**) | Y |
 | MORDHAU | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d0719866bced2277/#od-rRFgzqMZo3OMlLrmpHw) (Expires **September 14**) | Y |
 | Mortal Kombat X | | |
@@ -72,7 +72,7 @@ If a game is listed without a contributor, that means it's actively sought after
 | Project CARS 2 | | |
 | RAGE 2 | | |
 | RiME | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/25f650017cc52265/#tkfEzxLlrvOw0r9LUlMalg) (Expires **September 14**) | Y |
-| Rocket League | [@liamdawe](https://github.com/LiamDawe), [@RickAndTired](https://github.com/RickAndTired) | [Google Drive (@liamdawe)](https://drive.google.com/open?id=1sdotqV1Dy6Q5Fo7apn0S-rPlUYaWf2rl), [Google Drive (@RickAndTired Ceiling Shot)](https://drive.google.com/open?id=1AhoZ66kFJ1UNl0Qk8PyqYZPokFs0g-c_), [Google Drive (@RickAndTired Pinch)](https://drive.google.com/open?id=1yUFGSq8nsytND4WVNaADWWQYX90boa2_), [Google Drive (@RickAndTired Double Touch)](https://drive.google.com/open?id=1NYlUzAuV5K66ajFJ44xzD7m6a-bQdg8u) |
+| Rocket League | [@liamdawe](https://github.com/LiamDawe), [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1sdotqV1Dy6Q5Fo7apn0S-rPlUYaWf2rl) (@liamdawe), [Google Drive](https://drive.google.com/open?id=1AhoZ66kFJ1UNl0Qk8PyqYZPokFs0g-c_) (@RickAndTired Ceiling Shot), [Google Drive](https://drive.google.com/open?id=1yUFGSq8nsytND4WVNaADWWQYX90boa2_) (@RickAndTired Pinch), [Google Drive](https://drive.google.com/open?id=1NYlUzAuV5K66ajFJ44xzD7m6a-bQdg8u) (@RickAndTired Double Touch) |
 | Sekiro: Shadows Die Twice | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/c0cca7d1582b0435/#m7mpwoSbIVHXL5Lq7_mfSw) (Expires **September 14**) | Y |
 | Shotgun Farmers | | |
 | Sid Meier’s Civilization VI | | |
@@ -95,4 +95,4 @@ If a game is listed without a contributor, that means it's actively sought after
 | Warframe | | |
 | Wolfenstein II: The New Colossus | | |
 | Wreckfest | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/0742151dd770fb1e/#l0gWI_0AMxs0qIL2LG_v7g) (Expires **September 13**) | Y |
-| Yakuza Kiwami 2 | [@junglerobba](https://github.com/junglerobba) | [Google Drive (@junglerobba Ryuji Goda Fight)](https://drive.google.com/open?id=1HscNVLzS0kiMqXr5dORMCZT4GxHTRM1H) | Y |
+| Yakuza Kiwami 2 | [@junglerobba](https://github.com/junglerobba) | [Google Drive](https://drive.google.com/open?id=1HscNVLzS0kiMqXr5dORMCZT4GxHTRM1H) (@junglerobba Ryuji Goda Fight) | Y |
