@@ -24,6 +24,8 @@ I've divided the rules for submitting game videos into MUST, SHOULD and COULD se
 # Registry
 If a game is listed without a contributor, that means it's actively sought after. Feel free to jump in and help, or even add missing games for others to pick up.
 
+If you have contributed to this video project please add your preferred name to the [Credit Registry](https://github.com/mdiluz/linux-video-2019/wiki/Credit-Registry) to be credited accordingly.
+
 *NOTE: By adding your recordings to the list below, you're implicitly giving me permission to use it in the video. All work used will be credited accordingly.*
 
 | Game | Contributor | Clip Link(s) | Acquired |
