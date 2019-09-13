@@ -33,7 +33,7 @@ If you have contributed to this video project please add your preferred name to 
 | A Plague Tale: Innocence | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/b8175b5b75ff101a/#3KJ_rBChNjQnnPZspIF2Nw) (Expires **September 20**) | |
 | American Truck Simulator | | | |
 | Aragami | | | |
-| Beat Saber | | | |
+| Beat Saber | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/79261772c1654198/#DKrAKJoQt2twBiDaDdUMJA) (Expires **September 20**) | |
 | Brawlout | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/dcda969c4d5b8a93/#2JxA_IR8ZN-_kMLHHNb-Hg) (Expires **September 13**) | Y |
 | Dead Cells | | | |
 | Deep Rock Galactic | | | |
