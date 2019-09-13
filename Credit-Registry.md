@@ -1,0 +1,12 @@
+This is a live and editable wiki page tracking contributor credit preferences for this video project. Only the **Fullname** or **Shortname** text will be credited in the final video, any blank entries or offensive content will remain uncredited (i.e. anonymous)
+
+_**NOTE:** The submission deadline is currently **October 11**_
+
+| Contributor | Fullname | Shortname |
+| - | - | - |
+| [@Emanem](https://github.com/Emanem) | | |
+| [@junglerobba](https://github.com/junglerobba) | | |
+| [@liamdawe](https://github.com/LiamDawe) | | |
+| [@mdiluz](https://github.com/mdiluz) | | |
+| [@mimattr](https://github.com/mimattr) | TNG | TNG |
+| [@RickAndTired](https://github.com/RickAndTired) | | |
