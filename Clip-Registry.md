@@ -66,7 +66,7 @@ If you have contributed to this video project please add your preferred name to 
 | Moss | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
 | Move or Die | | | |
 | Mutant Year Zero: Road to Eden | | | |
-| No Man's Sky | [@corben78](https://twitter.com/corben78) | [Firefox Send](https://send.firefox.com/download/ccd6fa0feb610343/#j7ybkbA8nnUDSafXSyWzvg) (Expires **September 21**)| |
+| No Man's Sky | [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/ccd6fa0feb610343/#j7ybkbA8nnUDSafXSyWzvg) (Expires **September 21**) | |
 | OlliOlli | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1VdKJwaahjhDdDUsIRfKUDeKQR786Y8eZ) | Y |
 | Ori and the Blind Forest | | | |
 | Path of Exile | | | |
@@ -91,12 +91,12 @@ If you have contributed to this video project please add your preferred name to 
 | The Surge | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/020a602a3644f238/#Z4UTNd04QblwYY_U4mEuXw) (Expires **September 14**) | Y |
 | The Talos Principle VR | | | |
 | The Witcher 3: Wild Hunt | | | |
-| Thumper | | | |
+| Thumper | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/f9140a045db3ec81/#IUFR6n2MwJEyc4J8hqObaQ) (Expires **September 21**) | |
 | Total War: THREE KINGDOMS | | | |
 | Two Point Hospital | | | |
 | War Thunder | | | |
 | Warframe | | | |
-| Wolfenstein: The New Order | [corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/7f30471123076767/#Mnu0gq0Oq9ArCwpD-pOtuQ) (Expires **September 21**) | |
+| Wolfenstein: The New Order | [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/7f30471123076767/#Mnu0gq0Oq9ArCwpD-pOtuQ) (Expires **September 21**) | |
 | Wolfenstein II: The New Colossus | | | |
 | Wreckfest | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/0742151dd770fb1e/#l0gWI_0AMxs0qIL2LG_v7g) (Expires **September 13**) | Y |
 | Yakuza Kiwami 2 | [@junglerobba](https://github.com/junglerobba) | [Google Drive](https://drive.google.com/open?id=1HscNVLzS0kiMqXr5dORMCZT4GxHTRM1H) (@junglerobba Ryuji Goda Fight) | Y |
