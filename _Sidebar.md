@@ -1,0 +1,3 @@
+- [README](https://github.com/mdiluz/linux-video-2019/blob/master/README.md)
+- [CHANGELOG](https://github.com/mdiluz/linux-video-2019/wiki/Clip-Registry/_history)
+- [CREDIT](https://github.com/mdiluz/linux-video-2019/wiki/Credit-Registry)
