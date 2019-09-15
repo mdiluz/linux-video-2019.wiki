@@ -84,7 +84,7 @@ If you have contributed to this video project please add your preferred name to 
 | Spacelords | | | |
 | Spyro Reignited Trilogy | | | |
 | Sunset Overdrive | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/c44615110a17e807/#AWX0oujEuzMGdYBVnYhbrg) (Expires **September 14**) | Y |
-| SUPERHOT VR | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
+| SUPERHOT VR | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/1e4e6658096863f1/#FTKILW0fDT6tgom-1Afo7w) (Expires **September 22**) | |
 | The Dark Pictures Anthology: Man of Medan | | | |
 | The Lab | | | |
 | The Long Dark | | | |
