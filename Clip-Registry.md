@@ -80,7 +80,7 @@ If you have contributed to this video project please add your preferred name to 
 | Shotgun Farmers | | | |
 | Sid Meier’s Civilization VI | | | |
 | Slay the Spire | | | |
-| Space Pirate Trainer | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
+| Space Pirate Trainer | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/dfc265780dace6eb/#G1tfxTDTnStMqJz7QnMDLg) (Expires **September 22**) |
 | Spacelords | | | |
 | Spyro Reignited Trilogy | | | |
 | Sunset Overdrive | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/c44615110a17e807/#AWX0oujEuzMGdYBVnYhbrg) (Expires **September 14**) | Y |
