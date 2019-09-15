@@ -63,7 +63,7 @@ If you have contributed to this video project please add your preferred name to 
 | MONSTER HUNTER: WORLD | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/7110f174bf3d7160/#KJybc8bdv4jyma9CfGdDSA) (Expires **September 14**) | Y |
 | MORDHAU | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d0719866bced2277/#od-rRFgzqMZo3OMlLrmpHw) (Expires **September 14**) | Y |
 | Mortal Kombat X | | | |
-| Moss | [@mimattr](https://github.com/mimattr) | _ETA: September 15_ |
+| Moss | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/44d70a473cfcbcf6/#xJ5c2q8CJ5B7ifHoFzULeg) (Expires **September 22**) | |
 | Move or Die | | | |
 | Mutant Year Zero: Road to Eden | | | |
 | No Man's Sky | [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/ccd6fa0feb610343/#j7ybkbA8nnUDSafXSyWzvg) (Expires **September 21**) | |
@@ -80,7 +80,7 @@ If you have contributed to this video project please add your preferred name to 
 | Shotgun Farmers | | | |
 | Sid Meier’s Civilization VI | | | |
 | Slay the Spire | | | |
-| Space Pirate Trainer | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/dfc265780dace6eb/#G1tfxTDTnStMqJz7QnMDLg) (Expires **September 22**) |
+| Space Pirate Trainer | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/dfc265780dace6eb/#G1tfxTDTnStMqJz7QnMDLg) (Expires **September 22**) | |
 | Spacelords | | | |
 | Spyro Reignited Trilogy | | | |
 | Sunset Overdrive | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/c44615110a17e807/#AWX0oujEuzMGdYBVnYhbrg) (Expires **September 14**) | Y |
