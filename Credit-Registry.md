@@ -11,3 +11,4 @@ _**NOTE:** The submission deadline is currently **October 11**_
 | [@mdiluz](https://github.com/mdiluz) | | |
 | [@mimattr](https://github.com/mimattr) | TNG | TNG |
 | [@RickAndTired](https://github.com/RickAndTired) | | |
+| [@liamdawe](https://github.com/LiamDawe) | GamingOnLinux.com | GOL |
