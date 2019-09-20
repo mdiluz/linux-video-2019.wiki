@@ -30,10 +30,10 @@ If you have contributed to this video project please add your preferred name to 
 
 | Game | Contributor | Clip Link(s) | Acquired |
 | ---- | ----------- | ------------ | -------- |
-| A Plague Tale: Innocence | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/b8175b5b75ff101a/#3KJ_rBChNjQnnPZspIF2Nw) (Expires **September 20**) | |
+| A Plague Tale: Innocence | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/b8175b5b75ff101a/#3KJ_rBChNjQnnPZspIF2Nw) (Expires **September 20**) | Expired :( |
 | American Truck Simulator | | | |
 | Aragami | | | |
-| Beat Saber | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/79261772c1654198/#DKrAKJoQt2twBiDaDdUMJA) (Expires **September 20**) | |
+| Beat Saber | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/79261772c1654198/#DKrAKJoQt2twBiDaDdUMJA) (Expires **September 20**) | Y |
 | Brawlout | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/dcda969c4d5b8a93/#2JxA_IR8ZN-_kMLHHNb-Hg) (Expires **September 13**) | Y |
 | Dead Cells | | | |
 | Deep Rock Galactic | | | |
@@ -41,13 +41,13 @@ If you have contributed to this video project please add your preferred name to 
 | Distance | | | |
 | Divinity: Original Sin 2 | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1qBoBrKHvAaQ2Fq0nkwk4_otc-EqushGj)| Y |
 | Dota Underlords | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1Fsnx4lZ7YkMo7FVxnKoRwuhfPru64MSC) | Y |
-| Dying Light: The Following | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/9b28aa909802cdd4/#D1km39xub3u07wfFrWXROw) (Expires **September 26**) | |
+| Dying Light: The Following | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/9b28aa909802cdd4/#D1km39xub3u07wfFrWXROw) (Expires **September 26**) | Y |
 | eFootball PES 2020 | | | |
 | Elite: Dangerous | [@mdiluz](https://github.com/mdiluz) | [Google Drive](https://drive.google.com/file/d/1SaxIH50mGLGPei9gNYgwUpoqPxcP-NfK/view?usp=sharing) (@mdiluz Mining), [Google Drive](https://drive.google.com/file/d/15QJP0ACSWJfbsleOKHFSS4Z4jNISs2M1/view?usp=sharing) (@mdiluz FrameShift), [Google Drive](https://drive.google.com/file/d/1sWLCx3HhAOUfCNrjxSP8n4cd4InSUHKS/view?usp=sharing) (@mdiluz Idle) | Y |
 | Fallout 4 | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1BoSxeBd98A-InMZNAjtFABDI8hXnL2M1)| Y |
 | Fantasy Strike | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/fa97bc9a11f40899/#fWnUfobAsx8S5RVpKiGJlg) (Expires **September 14**) | Y |
 | Farm Together | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d082c910cff92b55/#yQFlFHSwrNZ50KgnyrUM3w) (Expires **September 13**) | Y |
-| Google Earth VR | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/536fbffc8cc30206/#qkpc4QRTriF54AVYT9gtoQ) (Expires **September 20**) | |
+| Google Earth VR | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/536fbffc8cc30206/#qkpc4QRTriF54AVYT9gtoQ) (Expires **September 20**) | Y |
 | Grand Theft Auto V | | | |
 | GRID Autosport | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1V04Iuy9Spcqtd2OiyhYCKiPRwMAH7_MY) | Y |
 | GRIP: Combat Racing | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/7f3caeae1a1a1dd8/#TjUWcWWdotqlyWZ8OEQXmg) (Expires **September 13**) | Y |
@@ -63,10 +63,10 @@ If you have contributed to this video project please add your preferred name to 
 | MONSTER HUNTER: WORLD | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/7110f174bf3d7160/#KJybc8bdv4jyma9CfGdDSA) (Expires **September 14**) | Y |
 | MORDHAU | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d0719866bced2277/#od-rRFgzqMZo3OMlLrmpHw) (Expires **September 14**) | Y |
 | Mortal Kombat X | | | |
-| Moss | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/44d70a473cfcbcf6/#xJ5c2q8CJ5B7ifHoFzULeg) (Expires **September 22**) | |
+| Moss | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/44d70a473cfcbcf6/#xJ5c2q8CJ5B7ifHoFzULeg) (Expires **September 22**) | Y |
 | Move or Die | | | |
 | Mutant Year Zero: Road to Eden | | | |
-| No Man's Sky | [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/ccd6fa0feb610343/#j7ybkbA8nnUDSafXSyWzvg) (Expires **September 21**) | |
+| No Man's Sky | [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/ccd6fa0feb610343/#j7ybkbA8nnUDSafXSyWzvg) (Expires **September 21**) | Expired :( |
 | OlliOlli | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1VdKJwaahjhDdDUsIRfKUDeKQR786Y8eZ) | Y |
 | Ori and the Blind Forest | | | |
 | Path of Exile | | | |
@@ -80,24 +80,24 @@ If you have contributed to this video project please add your preferred name to 
 | Shotgun Farmers | | | |
 | Sid Meier’s Civilization VI | | | |
 | Slay the Spire | | | |
-| Space Pirate Trainer | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/dfc265780dace6eb/#G1tfxTDTnStMqJz7QnMDLg) (Expires **September 22**) | |
+| Space Pirate Trainer | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/dfc265780dace6eb/#G1tfxTDTnStMqJz7QnMDLg) (Expires **September 22**) | Y |
 | Spacelords | | | |
 | Spyro Reignited Trilogy | | | |
 | Sunset Overdrive | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/c44615110a17e807/#AWX0oujEuzMGdYBVnYhbrg) (Expires **September 14**) | Y |
-| SUPERHOT VR | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/1e4e6658096863f1/#FTKILW0fDT6tgom-1Afo7w) (Expires **September 22**) | |
+| SUPERHOT VR | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/1e4e6658096863f1/#FTKILW0fDT6tgom-1Afo7w) (Expires **September 22**) | Y |
 | The Dark Pictures Anthology: Man of Medan | | | |
-| The Forest | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/7ab84fca0ffc8d24/#iRzgrjSQprAEaL_2Xq5bEw) (Expires **September 22**) | |
+| The Forest | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/7ab84fca0ffc8d24/#iRzgrjSQprAEaL_2Xq5bEw) (Expires **September 22**) | Y |
 | The Lab | | | |
 | The Long Dark | | | |
 | The Surge | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/020a602a3644f238/#Z4UTNd04QblwYY_U4mEuXw) (Expires **September 14**) | Y |
 | The Talos Principle VR | | | |
 | The Witcher 3: Wild Hunt | | | |
-| Thumper | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/f9140a045db3ec81/#IUFR6n2MwJEyc4J8hqObaQ) (Expires **September 21**) | |
+| Thumper | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/f9140a045db3ec81/#IUFR6n2MwJEyc4J8hqObaQ) (Expires **September 21**) | Y |
 | Total War: THREE KINGDOMS | | | |
 | Two Point Hospital | | | |
 | War Thunder | | | |
 | Warframe | | | |
-| Wolfenstein: The New Order | [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/7f30471123076767/#Mnu0gq0Oq9ArCwpD-pOtuQ) (Expires **September 21**) | |
+| Wolfenstein: The New Order | [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/7f30471123076767/#Mnu0gq0Oq9ArCwpD-pOtuQ) (Expires **September 21**) | Y |
 | Wolfenstein II: The New Colossus | | | |
 | Wreckfest | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/0742151dd770fb1e/#l0gWI_0AMxs0qIL2LG_v7g) (Expires **September 13**) | Y |
 | Yakuza Kiwami 2 | [@junglerobba](https://github.com/junglerobba) | [Google Drive](https://drive.google.com/open?id=1HscNVLzS0kiMqXr5dORMCZT4GxHTRM1H) (@junglerobba Ryuji Goda Fight) | Y |
