@@ -30,7 +30,7 @@ If you have contributed to this video project please add your preferred name to 
 
 | Game | Contributor | Clip Link(s) | Acquired |
 | ---- | ----------- | ------------ | -------- |
-| A Plague Tale: Innocence | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/b8175b5b75ff101a/#3KJ_rBChNjQnnPZspIF2Nw) (Expires **September 20**) | Expired :( |
+| A Plague Tale: Innocence | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/6576b12c4012aa73/#UvJYOLjBo3jb82rNo1KAXA) (Expires **September 27**) | |
 | American Truck Simulator | | | |
 | Aragami | | | |
 | Beat Saber | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/79261772c1654198/#DKrAKJoQt2twBiDaDdUMJA) (Expires **September 20**) | Y |
@@ -41,6 +41,7 @@ If you have contributed to this video project please add your preferred name to 
 | Distance | | | |
 | Divinity: Original Sin 2 | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1qBoBrKHvAaQ2Fq0nkwk4_otc-EqushGj)| Y |
 | Dota Underlords | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1Fsnx4lZ7YkMo7FVxnKoRwuhfPru64MSC) | Y |
+| DRAG | | | |
 | Dying Light: The Following | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/9b28aa909802cdd4/#D1km39xub3u07wfFrWXROw) (Expires **September 26**) | Y |
 | eFootball PES 2020 | | | |
 | Elite: Dangerous | [@mdiluz](https://github.com/mdiluz) | [Google Drive](https://drive.google.com/file/d/1SaxIH50mGLGPei9gNYgwUpoqPxcP-NfK/view?usp=sharing) (@mdiluz Mining), [Google Drive](https://drive.google.com/file/d/15QJP0ACSWJfbsleOKHFSS4Z4jNISs2M1/view?usp=sharing) (@mdiluz FrameShift), [Google Drive](https://drive.google.com/file/d/1sWLCx3HhAOUfCNrjxSP8n4cd4InSUHKS/view?usp=sharing) (@mdiluz Idle) | Y |
@@ -66,7 +67,7 @@ If you have contributed to this video project please add your preferred name to 
 | Moss | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/44d70a473cfcbcf6/#xJ5c2q8CJ5B7ifHoFzULeg) (Expires **September 22**) | Y |
 | Move or Die | | | |
 | Mutant Year Zero: Road to Eden | | | |
-| No Man's Sky | [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/ccd6fa0feb610343/#j7ybkbA8nnUDSafXSyWzvg) (Expires **September 21**) | Expired :( |
+| No Man's Sky | [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/f6aeab88dbb728f1/#PbJPBWTm9CTckKp-kL88qQ) (Expires **September 27**) | |
 | OlliOlli | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1VdKJwaahjhDdDUsIRfKUDeKQR786Y8eZ) | Y |
 | Ori and the Blind Forest | | | |
 | Path of Exile | | | |
