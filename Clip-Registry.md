@@ -79,6 +79,7 @@ If you have contributed to this video project please add your preferred name to 
 | RiME | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/25f650017cc52265/#tkfEzxLlrvOw0r9LUlMalg) (Expires **September 14**) | Y |
 | Rocket League | [@liamdawe](https://github.com/LiamDawe), [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1sdotqV1Dy6Q5Fo7apn0S-rPlUYaWf2rl) (@liamdawe), [Google Drive](https://drive.google.com/open?id=1AhoZ66kFJ1UNl0Qk8PyqYZPokFs0g-c_) (@RickAndTired Ceiling Shot), [Google Drive](https://drive.google.com/open?id=1yUFGSq8nsytND4WVNaADWWQYX90boa2_) (@RickAndTired Pinch), [Google Drive](https://drive.google.com/open?id=1NYlUzAuV5K66ajFJ44xzD7m6a-bQdg8u) (@RickAndTired Double Touch) |
 | Sekiro: Shadows Die Twice | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/c0cca7d1582b0435/#m7mpwoSbIVHXL5Lq7_mfSw) (Expires **September 14**) | Y |
+| Session | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/542ec44f8b3b038a/#2YjEHz9sceQYcyf6_LQPyw) (Expires **September 28**) | |
 | Shotgun Farmers | | | |
 | Sid Meier’s Civilization VI | | | |
 | Slay the Spire | | | |
