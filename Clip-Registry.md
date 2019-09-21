@@ -52,6 +52,7 @@ If you have contributed to this video project please add your preferred name to 
 | Grand Theft Auto V | | | |
 | GRID Autosport | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1V04Iuy9Spcqtd2OiyhYCKiPRwMAH7_MY) | Y |
 | GRIP: Combat Racing | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/7f3caeae1a1a1dd8/#TjUWcWWdotqlyWZ8OEQXmg) (Expires **September 13**) | Y |
+| Guacamelee! 2 | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/258cf5e90d5b85a1/#hVsnVhXc6JpABqL2ZkxKDw) (Expires **September 28**) | |
 | Guild Wars 2 | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1yLbFWb-i31qTpECrpg-oY_XYPx9ac5W2) | Y |
 | Hellblade: Senua's Sacrifice | | | |
 | HITMAN 2 | | | |
