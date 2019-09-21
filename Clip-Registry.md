@@ -70,9 +70,9 @@ If you have contributed to this video project please add your preferred name to 
 | Mutant Year Zero: Road to Eden | | | |
 | No Man's Sky | [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/f6aeab88dbb728f1/#PbJPBWTm9CTckKp-kL88qQ) (Expires **September 27**) | |
 | OlliOlli | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1VdKJwaahjhDdDUsIRfKUDeKQR786Y8eZ) | Y |
-| Ori and the Blind Forest | | | |
+| Ori and the Blind Forest | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/e03fc98e6ef35503/#M7IJZKaPAyFs8gWpxPHT4Q) (Expires **September 28**) | |
 | Path of Exile | | | |
-| Pavlov VR | [@mimattr](https://github.com/mimattr) | _ETA: September 22_ |
+| Pavlov VR | [@mimattr](https://github.com/mimattr) | | |
 | Prey | | | |
 | Project CARS 2 | | | |
 | RAGE 2 | | | |
