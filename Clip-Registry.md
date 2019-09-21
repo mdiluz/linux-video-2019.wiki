@@ -66,7 +66,7 @@ If you have contributed to this video project please add your preferred name to 
 | MORDHAU | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d0719866bced2277/#od-rRFgzqMZo3OMlLrmpHw) (Expires **September 14**) | Y |
 | Mortal Kombat X | | | |
 | Moss | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/44d70a473cfcbcf6/#xJ5c2q8CJ5B7ifHoFzULeg) (Expires **September 22**) | Y |
-| Move or Die | | | |
+| Move or Die | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/c5f5281d406cdf1c/#KafXlu_-lmsXSV792orjfA) (Expires **September 28**) | |
 | Mutant Year Zero: Road to Eden | | | |
 | No Man's Sky | [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/f6aeab88dbb728f1/#PbJPBWTm9CTckKp-kL88qQ) (Expires **September 27**) | |
 | OlliOlli | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1VdKJwaahjhDdDUsIRfKUDeKQR786Y8eZ) | Y |
