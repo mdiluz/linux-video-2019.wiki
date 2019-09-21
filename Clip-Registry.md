@@ -57,7 +57,7 @@ If you have contributed to this video project please add your preferred name to 
 | Hellblade: Senua's Sacrifice | | | |
 | HITMAN 2 | | | |
 | Homefront: The Revolution | | | |
-| Insurgency: Sandstorm | | | |
+| Insurgency: Sandstorm | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/9e71a52b136c788f/#DWepH94wqeYPuaWWfemKuw) (Expires **September 28**) | |
 | Just Cause 4 | | | |
 | METAL GEAR SOLID V: THE PHANTOM PAIN | | | |
 | Metro: Last Light Redux | | | |
