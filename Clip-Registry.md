@@ -30,7 +30,7 @@ If you have contributed to this video project please add your preferred name to 
 
 | Game | Contributor | Clip Link(s) | Acquired |
 | ---- | ----------- | ------------ | -------- |
-| A Plague Tale: Innocence | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/6576b12c4012aa73/#UvJYOLjBo3jb82rNo1KAXA) (Expires **September 27**) | |
+| A Plague Tale: Innocence | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/6576b12c4012aa73/#UvJYOLjBo3jb82rNo1KAXA) (Expires **September 27**) | Y |
 | American Truck Simulator | | | |
 | Aragami | | | |
 | Beat Saber | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/79261772c1654198/#DKrAKJoQt2twBiDaDdUMJA) (Expires **September 20**) | Y |
@@ -52,12 +52,12 @@ If you have contributed to this video project please add your preferred name to 
 | Grand Theft Auto V | | | |
 | GRID Autosport | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1V04Iuy9Spcqtd2OiyhYCKiPRwMAH7_MY) | Y |
 | GRIP: Combat Racing | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/7f3caeae1a1a1dd8/#TjUWcWWdotqlyWZ8OEQXmg) (Expires **September 13**) | Y |
-| Guacamelee! 2 | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/258cf5e90d5b85a1/#hVsnVhXc6JpABqL2ZkxKDw) (Expires **September 28**) | |
+| Guacamelee! 2 | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/258cf5e90d5b85a1/#hVsnVhXc6JpABqL2ZkxKDw) (Expires **September 28**) | Y |
 | Guild Wars 2 | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1yLbFWb-i31qTpECrpg-oY_XYPx9ac5W2) | Y |
 | Hellblade: Senua's Sacrifice | | | |
 | HITMAN 2 | | | |
 | Homefront: The Revolution | | | |
-| Insurgency: Sandstorm | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/9e71a52b136c788f/#DWepH94wqeYPuaWWfemKuw) (Expires **September 28**) | |
+| Insurgency: Sandstorm | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/9e71a52b136c788f/#DWepH94wqeYPuaWWfemKuw) (Expires **September 28**) | Y |
 | Just Cause 4 | | | |
 | METAL GEAR SOLID V: THE PHANTOM PAIN | | | |
 | Metro: Last Light Redux | | | |
@@ -66,11 +66,11 @@ If you have contributed to this video project please add your preferred name to 
 | MORDHAU | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d0719866bced2277/#od-rRFgzqMZo3OMlLrmpHw) (Expires **September 14**) | Y |
 | Mortal Kombat X | | | |
 | Moss | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/44d70a473cfcbcf6/#xJ5c2q8CJ5B7ifHoFzULeg) (Expires **September 22**) | Y |
-| Move or Die | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/c5f5281d406cdf1c/#KafXlu_-lmsXSV792orjfA) (Expires **September 28**) | |
+| Move or Die | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/c5f5281d406cdf1c/#KafXlu_-lmsXSV792orjfA) (Expires **September 28**) | Y |
 | Mutant Year Zero: Road to Eden | | | |
-| No Man's Sky | [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/f6aeab88dbb728f1/#PbJPBWTm9CTckKp-kL88qQ) (Expires **September 27**) | |
+| No Man's Sky | [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/f6aeab88dbb728f1/#PbJPBWTm9CTckKp-kL88qQ) (Expires **September 27**) | Y |
 | OlliOlli | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1VdKJwaahjhDdDUsIRfKUDeKQR786Y8eZ) | Y |
-| Ori and the Blind Forest | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/e03fc98e6ef35503/#M7IJZKaPAyFs8gWpxPHT4Q) (Expires **September 28**) | |
+| Ori and the Blind Forest | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/e03fc98e6ef35503/#M7IJZKaPAyFs8gWpxPHT4Q) (Expires **September 28**) | Y |
 | Path of Exile | | | |
 | Pavlov VR | [@mimattr](https://github.com/mimattr) | | |
 | Prey | | | |
@@ -79,7 +79,7 @@ If you have contributed to this video project please add your preferred name to 
 | RiME | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/25f650017cc52265/#tkfEzxLlrvOw0r9LUlMalg) (Expires **September 14**) | Y |
 | Rocket League | [@liamdawe](https://github.com/LiamDawe), [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1sdotqV1Dy6Q5Fo7apn0S-rPlUYaWf2rl) (@liamdawe), [Google Drive](https://drive.google.com/open?id=1AhoZ66kFJ1UNl0Qk8PyqYZPokFs0g-c_) (@RickAndTired Ceiling Shot), [Google Drive](https://drive.google.com/open?id=1yUFGSq8nsytND4WVNaADWWQYX90boa2_) (@RickAndTired Pinch), [Google Drive](https://drive.google.com/open?id=1NYlUzAuV5K66ajFJ44xzD7m6a-bQdg8u) (@RickAndTired Double Touch) |
 | Sekiro: Shadows Die Twice | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/c0cca7d1582b0435/#m7mpwoSbIVHXL5Lq7_mfSw) (Expires **September 14**) | Y |
-| Session | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/542ec44f8b3b038a/#2YjEHz9sceQYcyf6_LQPyw) (Expires **September 28**) | |
+| Session | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/542ec44f8b3b038a/#2YjEHz9sceQYcyf6_LQPyw) (Expires **September 28**) | Y |
 | Shotgun Farmers | | | |
 | Sid Meier’s Civilization VI | | | |
 | Slay the Spire | | | |
