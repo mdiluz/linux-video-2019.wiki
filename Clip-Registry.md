@@ -94,7 +94,7 @@ If you have contributed to this video project please add your preferred name to 
 | The Long Dark | | | |
 | The Surge | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/020a602a3644f238/#Z4UTNd04QblwYY_U4mEuXw) (Expires **September 14**) | Y |
 | The Talos Principle VR | | | |
-| The Witcher 3: Wild Hunt | | | |
+| The Witcher 3: Wild Hunt | [@serjor](https://github.com/serjor) | [Firefox Send](https://send.firefox.com/download/daf282d43f876ed1/#ZjzrsqvPY4OghKc9KVQnig) (Expires **September 29**)| |
 | Thumper | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/f9140a045db3ec81/#IUFR6n2MwJEyc4J8hqObaQ) (Expires **September 21**) | Y |
 | Total War: THREE KINGDOMS | | | |
 | Two Point Hospital | | | |
