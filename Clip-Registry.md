@@ -32,12 +32,12 @@ If you have contributed to this video project please add your preferred name to 
 | ---- | ----------- | ------------ | -------- |
 | A Plague Tale: Innocence | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/6576b12c4012aa73/#UvJYOLjBo3jb82rNo1KAXA) (Expires **September 27**) | Y |
 | American Truck Simulator | | | |
-| Aragami | [@serjor](https://github.com/serjor)| [Firefox Send](https://send.firefox.com/download/18e83ea8e84726e7/#6z23AXaCMX97lyIt-4yEkQ) (Expires **September 29**)| |
+| Aragami | [@serjor](https://github.com/serjor) | [Firefox Send](https://send.firefox.com/download/18e83ea8e84726e7/#6z23AXaCMX97lyIt-4yEkQ) (Expires **September 29**) | |
 | Beat Saber | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/79261772c1654198/#DKrAKJoQt2twBiDaDdUMJA) (Expires **September 20**) | Y |
 | Brawlout | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/dcda969c4d5b8a93/#2JxA_IR8ZN-_kMLHHNb-Hg) (Expires **September 13**) | Y |
 | Dead Cells | | | |
 | Deep Rock Galactic | | | |
-| DiRT 4 | | | |
+| DiRT 4 | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/aa1330752a6f1082/#gTMg9pPWJ2XBIl133ETGVw) (Expires **September 29**) | |
 | Distance | | | |
 | Divinity: Original Sin 2 | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1qBoBrKHvAaQ2Fq0nkwk4_otc-EqushGj)| Y |
 | Dota Underlords | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1Fsnx4lZ7YkMo7FVxnKoRwuhfPru64MSC) | Y |
@@ -60,7 +60,6 @@ If you have contributed to this video project please add your preferred name to 
 | Insurgency: Sandstorm | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/9e71a52b136c788f/#DWepH94wqeYPuaWWfemKuw) (Expires **September 28**) | Y |
 | Just Cause 4 | | | |
 | METAL GEAR SOLID V: THE PHANTOM PAIN | | | |
-| Metro: Last Light Redux | | | |
 | Middle-earth: Shadow of Mordor | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1CVz3QxBYxhjzHr9s7I1zgCp7tI9-BHq4) | Y |
 | MONSTER HUNTER: WORLD | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/7110f174bf3d7160/#KJybc8bdv4jyma9CfGdDSA) (Expires **September 14**) | Y |
 | MORDHAU | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d0719866bced2277/#od-rRFgzqMZo3OMlLrmpHw) (Expires **September 14**) | Y |
@@ -94,7 +93,7 @@ If you have contributed to this video project please add your preferred name to 
 | The Long Dark | | | |
 | The Surge | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/020a602a3644f238/#Z4UTNd04QblwYY_U4mEuXw) (Expires **September 14**) | Y |
 | The Talos Principle VR | | | |
-| The Witcher 3: Wild Hunt | [@serjor](https://github.com/serjor) | [Firefox Send](https://send.firefox.com/download/bb91475ee4366984/#ap61U5882EI5F9Gxq7fS-g) (Expires **September 29**)| |
+| The Witcher 3: Wild Hunt | [@serjor](https://github.com/serjor) | [Firefox Send](https://send.firefox.com/download/bb91475ee4366984/#ap61U5882EI5F9Gxq7fS-g) (Expires **September 29**) | |
 | Thumper | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/f9140a045db3ec81/#IUFR6n2MwJEyc4J8hqObaQ) (Expires **September 21**) | Y |
 | Total War: THREE KINGDOMS | | | |
 | Two Point Hospital | | | |
