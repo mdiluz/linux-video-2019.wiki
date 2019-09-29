@@ -91,7 +91,7 @@ If you have contributed to this video project please add your preferred name to 
 | The Dark Pictures Anthology: Man of Medan | | | |
 | The Forest | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/7ab84fca0ffc8d24/#iRzgrjSQprAEaL_2Xq5bEw) (Expires **September 22**) | Y |
 | The Lab | | | |
-| The Long Dark | | | |
+| The Long Dark | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/5bc5f247a74fea39/#reDogAgG25VBt8C_hxghDg) (Expires **October 5**) | |
 | The Surge | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/020a602a3644f238/#Z4UTNd04QblwYY_U4mEuXw) (Expires **September 14**) | Y |
 | The Talos Principle VR | | | |
 | The Witcher 3: Wild Hunt | [@serjor](https://github.com/serjor) | [Firefox Send](https://send.firefox.com/download/bb91475ee4366984/#ap61U5882EI5F9Gxq7fS-g) (Expires **September 29**) | Y |
