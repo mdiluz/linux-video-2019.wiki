@@ -32,7 +32,7 @@ If you have contributed to this video project please add your preferred name to 
 | ---- | ----------- | ------------ | -------- |
 | A Plague Tale: Innocence | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/6576b12c4012aa73/#UvJYOLjBo3jb82rNo1KAXA) (Expires **September 27**) | Y |
 | American Truck Simulator | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/a93dcbd4acd39407/#m2pKNYUuRWfgDZETgYfbLg) (Expires **October 5**) | |
-| Aragami | [@serjor](https://github.com/serjor) | [Firefox Send](https://send.firefox.com/download/18e83ea8e84726e7/#6z23AXaCMX97lyIt-4yEkQ) (Expires **September 29**) | Y |
+| Aragami | [@mimattr](https://github.com/mimattr), [@serjor](https://github.com/serjor) | [Firefox Send](https://send.firefox.com/download/e27fa9401c325cb2/#-1awm5x4IyKw3B7Z5jgnkQ) (@mimattr Nightfall, Expires **October 5**), [Firefox Send](https://send.firefox.com/download/18e83ea8e84726e7/#6z23AXaCMX97lyIt-4yEkQ) (@serjor Dragon, Expires **September 29**) | |
 | Beat Saber | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/79261772c1654198/#DKrAKJoQt2twBiDaDdUMJA) (Expires **September 20**) | Y |
 | Brawlout | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/dcda969c4d5b8a93/#2JxA_IR8ZN-_kMLHHNb-Hg) (Expires **September 13**) | Y |
 | Dead Cells | | | |
