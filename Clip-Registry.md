@@ -74,6 +74,7 @@ If you have contributed to this video project please add your preferred name to 
 | Pavlov VR | [@mimattr](https://github.com/mimattr) | | |
 | Prey | | | |
 | Project CARS 2 | | | |
+| Quake Champions | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/100e2e3aea781653/#gaOA_nUzs38P_xvfYO0jdA) (Expires **October 5**) | |
 | RAGE 2 | | | |
 | RiME | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/25f650017cc52265/#tkfEzxLlrvOw0r9LUlMalg) (Expires **September 14**) | Y |
 | Rocket League | [@liamdawe](https://github.com/LiamDawe), [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1sdotqV1Dy6Q5Fo7apn0S-rPlUYaWf2rl) (@liamdawe), [Google Drive](https://drive.google.com/open?id=1AhoZ66kFJ1UNl0Qk8PyqYZPokFs0g-c_) (@RickAndTired Ceiling Shot), [Google Drive](https://drive.google.com/open?id=1yUFGSq8nsytND4WVNaADWWQYX90boa2_) (@RickAndTired Pinch), [Google Drive](https://drive.google.com/open?id=1NYlUzAuV5K66ajFJ44xzD7m6a-bQdg8u) (@RickAndTired Double Touch) |
