@@ -55,7 +55,7 @@ If you have contributed to this video project please add your preferred name to 
 | Guacamelee! 2 | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/258cf5e90d5b85a1/#hVsnVhXc6JpABqL2ZkxKDw) (Expires **September 28**) | Y |
 | Guild Wars 2 | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1yLbFWb-i31qTpECrpg-oY_XYPx9ac5W2) | Y |
 | Hellblade: Senua's Sacrifice | | | |
-| HITMAN 2 | | | |
+| HITMAN 2 | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/64e1e1042c54f603/#0BuvHyJ2zohQ9J8wRgiM8Q) (Expires **October 5**) | |
 | Homefront: The Revolution | | | |
 | Insurgency: Sandstorm | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/9e71a52b136c788f/#DWepH94wqeYPuaWWfemKuw) (Expires **September 28**) | Y |
 | Just Cause 4 | | | |
