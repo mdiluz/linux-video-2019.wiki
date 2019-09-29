@@ -33,7 +33,7 @@ If you have contributed to this video project please add your preferred name to 
 | A Plague Tale: Innocence | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/6576b12c4012aa73/#UvJYOLjBo3jb82rNo1KAXA) (Expires **September 27**) | Y |
 | American Truck Simulator | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/a93dcbd4acd39407/#m2pKNYUuRWfgDZETgYfbLg) (Expires **October 5**) | |
 | Aragami | [@mimattr](https://github.com/mimattr), [@serjor](https://github.com/serjor) | [Firefox Send](https://send.firefox.com/download/e27fa9401c325cb2/#-1awm5x4IyKw3B7Z5jgnkQ) (@mimattr Nightfall, Expires **October 5**), [Firefox Send](https://send.firefox.com/download/18e83ea8e84726e7/#6z23AXaCMX97lyIt-4yEkQ) (@serjor Dragon, Expires **September 29**) | |
-| Beat Saber | [@mimattr](https://github.com/mimattr), [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/79261772c1654198/#DKrAKJoQt2twBiDaDdUMJA) (Expires **September 20**), [Firefox Send (corben78)](https://send.firefox.com/download/12b94b4f3a1f29db/#SOt7eltydM1zq5TgTG8aKA) (Expires **October 6**) | Y |
+| Beat Saber | [@mimattr](https://github.com/mimattr), [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/79261772c1654198/#DKrAKJoQt2twBiDaDdUMJA) (@mimattr, Expires **September 20**), [Firefox Send](https://send.firefox.com/download/12b94b4f3a1f29db/#SOt7eltydM1zq5TgTG8aKA) (@corben78, Expires **October 6**) | |
 | Brawlout | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/dcda969c4d5b8a93/#2JxA_IR8ZN-_kMLHHNb-Hg) (Expires **September 13**) | Y |
 | Dead Cells | | | |
 | Deep Rock Galactic | | | |
@@ -80,7 +80,7 @@ If you have contributed to this video project please add your preferred name to 
 | Rocket League | [@liamdawe](https://github.com/LiamDawe), [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1sdotqV1Dy6Q5Fo7apn0S-rPlUYaWf2rl) (@liamdawe), [Google Drive](https://drive.google.com/open?id=1AhoZ66kFJ1UNl0Qk8PyqYZPokFs0g-c_) (@RickAndTired Ceiling Shot), [Google Drive](https://drive.google.com/open?id=1yUFGSq8nsytND4WVNaADWWQYX90boa2_) (@RickAndTired Pinch), [Google Drive](https://drive.google.com/open?id=1NYlUzAuV5K66ajFJ44xzD7m6a-bQdg8u) (@RickAndTired Double Touch) |
 | Sekiro: Shadows Die Twice | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/c0cca7d1582b0435/#m7mpwoSbIVHXL5Lq7_mfSw) (Expires **September 14**) | Y |
 | Session | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/542ec44f8b3b038a/#2YjEHz9sceQYcyf6_LQPyw) (Expires **September 28**) | Y |
-| Shotgun Farmers | | | |
+| Shotgun Farmers | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/2f20791dfae37954/#0dft5VcmtPe9SwXhp-Jd8A) (Expires **October 5**) | |
 | Sid Meier’s Civilization VI | | | |
 | Slay the Spire | | | |
 | Space Pirate Trainer | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/dfc265780dace6eb/#G1tfxTDTnStMqJz7QnMDLg) (Expires **September 22**) | Y |
