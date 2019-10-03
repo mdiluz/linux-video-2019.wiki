@@ -9,7 +9,7 @@ _**NOTE:** The submission deadline is currently **October 11**_
 | [@junglerobba](https://github.com/junglerobba) | | |
 | [@liamdawe](https://github.com/LiamDawe) | | |
 | [@mdiluz](https://github.com/mdiluz) | Marc Di Luzio | mdiluz |
-| [@mimattr](https://github.com/mimattr) | TNG | TNG |
+| [@mimattr](https://github.com/mimattr) | TNG247.com | TNG |
 | [@RickAndTired](https://github.com/RickAndTired) | | |
 | [@liamdawe](https://github.com/LiamDawe) | GamingOnLinux.com | GOL |
 | [@serjor](https://github.com/serjor) | jugandoenlinux.com | JEL |
