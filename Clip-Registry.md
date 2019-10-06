@@ -85,7 +85,7 @@ If you have contributed to this video project please add your preferred name to 
 | Slay the Spire | | | |
 | Space Pirate Trainer | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/b2b4e6a01dc4f23a/#hu-sW772Int8dMfrIowa9w) (Expires **October 12**) | |
 | Spacelords | | | |
-| Spyro Reignited Trilogy | | | |
+| Spyro Reignited Trilogy | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/629b1d1b33bee26c/#TcsqCfGJ91061y5T_i38Uw) (Expires **October 12**) | |
 | Subnautica | [@corben78](https://twitter.com/corben78) | [Firefox Send](https://send.firefox.com/download/1ec5a23b0cd353f7/#VB9yXPQgXkom3llpwjgqXA) (Expires **October 6**) | |
 | Sunset Overdrive | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/c44615110a17e807/#AWX0oujEuzMGdYBVnYhbrg) (Expires **September 14**) | Y |
 | SUPERHOT VR | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/1e4e6658096863f1/#FTKILW0fDT6tgom-1Afo7w) (Expires **September 22**) | Y |
