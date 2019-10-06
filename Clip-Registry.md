@@ -45,6 +45,7 @@ If you have contributed to this video project please add your preferred name to 
 | Dying Light: The Following | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/9b28aa909802cdd4/#D1km39xub3u07wfFrWXROw) (Expires **September 26**) | Y |
 | eFootball PES 2020 | | | |
 | Elite: Dangerous | [@mdiluz](https://github.com/mdiluz) | [Google Drive](https://drive.google.com/file/d/1SaxIH50mGLGPei9gNYgwUpoqPxcP-NfK/view?usp=sharing) (@mdiluz Mining), [Google Drive](https://drive.google.com/file/d/15QJP0ACSWJfbsleOKHFSS4Z4jNISs2M1/view?usp=sharing) (@mdiluz FrameShift), [Google Drive](https://drive.google.com/file/d/1sWLCx3HhAOUfCNrjxSP8n4cd4InSUHKS/view?usp=sharing) (@mdiluz Idle) | Y |
+| Faeria | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/98e7d31c7b4dc9d4/#K3Y7S4EoPFPSDYM_wM3w1g) (Expires **October 12**) | |
 | Fallout 4 | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1BoSxeBd98A-InMZNAjtFABDI8hXnL2M1)| Y |
 | Fantasy Strike | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/fa97bc9a11f40899/#fWnUfobAsx8S5RVpKiGJlg) (Expires **September 14**) | Y |
 | Farm Together | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d082c910cff92b55/#yQFlFHSwrNZ50KgnyrUM3w) (Expires **September 13**) | Y |
