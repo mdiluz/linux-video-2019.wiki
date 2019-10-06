@@ -95,7 +95,7 @@ If you have contributed to this video project please add your preferred name to 
 | The Lab | | | |
 | The Long Dark | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/5bc5f247a74fea39/#reDogAgG25VBt8C_hxghDg) (Expires **October 5**) | |
 | The Surge | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/020a602a3644f238/#Z4UTNd04QblwYY_U4mEuXw) (Expires **September 14**) | Y |
-| The Talos Principle VR | | | |
+| The Talos Principle VR | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/be427b5489f9567b/#lzV4f0jfG9tXSg53EWjoLQ) (Expires **October 12**) | |
 | The Witcher 3: Wild Hunt | [@serjor](https://github.com/serjor) | [Firefox Send](https://send.firefox.com/download/bb91475ee4366984/#ap61U5882EI5F9Gxq7fS-g) (Expires **September 29**) | Y |
 | Thumper | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/f9140a045db3ec81/#IUFR6n2MwJEyc4J8hqObaQ) (Expires **September 21**) | Y |
 | Total War: THREE KINGDOMS | | | |
