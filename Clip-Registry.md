@@ -41,7 +41,7 @@ If you have contributed to this video project please add your preferred name to 
 | Distance | | | |
 | Divinity: Original Sin 2 | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1qBoBrKHvAaQ2Fq0nkwk4_otc-EqushGj)| Y |
 | Dota Underlords | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1Fsnx4lZ7YkMo7FVxnKoRwuhfPru64MSC) | Y |
-| DRAG | | | |
+| DRAG* | | | |
 | Dying Light: The Following | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/9b28aa909802cdd4/#D1km39xub3u07wfFrWXROw) (Expires **September 26**) | Y |
 | eFootball PES 2020 | | | |
 | Elite: Dangerous | [@mdiluz](https://github.com/mdiluz) | [Google Drive](https://drive.google.com/file/d/1SaxIH50mGLGPei9gNYgwUpoqPxcP-NfK/view?usp=sharing) (@mdiluz Mining), [Google Drive](https://drive.google.com/file/d/15QJP0ACSWJfbsleOKHFSS4Z4jNISs2M1/view?usp=sharing) (@mdiluz FrameShift), [Google Drive](https://drive.google.com/file/d/1sWLCx3HhAOUfCNrjxSP8n4cd4InSUHKS/view?usp=sharing) (@mdiluz Idle) | Y |
@@ -77,6 +77,7 @@ If you have contributed to this video project please add your preferred name to 
 | Project CARS 2 | | | |
 | Quake Champions | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/100e2e3aea781653/#gaOA_nUzs38P_xvfYO0jdA) (Expires **October 5**) | |
 | RAGE 2 | | | |
+| Relic Hunters Legend* | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/8940067dc3176ee6/#-jHaR9X-Plvrt5K2nGe8QA) (Expires **October 13**) | |
 | RiME | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/25f650017cc52265/#tkfEzxLlrvOw0r9LUlMalg) (Expires **September 14**) | Y |
 | Rocket League | [@liamdawe](https://github.com/LiamDawe), [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1sdotqV1Dy6Q5Fo7apn0S-rPlUYaWf2rl) (@liamdawe), [Google Drive](https://drive.google.com/open?id=1AhoZ66kFJ1UNl0Qk8PyqYZPokFs0g-c_) (@RickAndTired Ceiling Shot), [Google Drive](https://drive.google.com/open?id=1yUFGSq8nsytND4WVNaADWWQYX90boa2_) (@RickAndTired Pinch), [Google Drive](https://drive.google.com/open?id=1NYlUzAuV5K66ajFJ44xzD7m6a-bQdg8u) (@RickAndTired Double Touch) |
 | Sekiro: Shadows Die Twice | [@Emanem](https://github.com/Emanem) | [Firefox Send](https://send.firefox.com/download/c0cca7d1582b0435/#m7mpwoSbIVHXL5Lq7_mfSw) (Expires **September 14**) | Y |
@@ -108,3 +109,5 @@ If you have contributed to this video project please add your preferred name to 
 | Wreckfest | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/0742151dd770fb1e/#l0gWI_0AMxs0qIL2LG_v7g) (Expires **September 13**) | Y |
 | X-Plane 11 | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/f819a0de6f49c32d/#o_1R0TNt9qvXZYi-7TJtYQ) (Expires **October 12**) | |
 | Yakuza Kiwami 2 | [@junglerobba](https://github.com/junglerobba) | [Google Drive](https://drive.google.com/open?id=1HscNVLzS0kiMqXr5dORMCZT4GxHTRM1H) (@junglerobba Ryuji Goda Fight) | Y |
+
+_* Denotes upcoming game (2020)_
