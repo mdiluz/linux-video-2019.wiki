@@ -41,7 +41,7 @@ If you have contributed to this video project please add your preferred name to 
 | Distance | | | |
 | Divinity: Original Sin 2 | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1qBoBrKHvAaQ2Fq0nkwk4_otc-EqushGj)| Y |
 | Dota Underlords | [@RickAndTired](https://github.com/RickAndTired) | [Google Drive](https://drive.google.com/open?id=1Fsnx4lZ7YkMo7FVxnKoRwuhfPru64MSC) | Y |
-| DRAG* | | | |
+| DRAG* | [@tfolkers](https://github.com/tfolkers) | [Firefox Send](https://send.firefox.com/download/70abde41ec38aa4f/#DSmekmnSy64ROjiRjnAv8Q) | Expires **October 18** |
 | Dying Light: The Following | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/9b28aa909802cdd4/#D1km39xub3u07wfFrWXROw) (Expires **September 26**) | Y |
 | eFootball PES 2020 | | | |
 | Elite: Dangerous | [@mdiluz](https://github.com/mdiluz) | [Google Drive](https://drive.google.com/file/d/1SaxIH50mGLGPei9gNYgwUpoqPxcP-NfK/view?usp=sharing) (@mdiluz Mining), [Google Drive](https://drive.google.com/file/d/15QJP0ACSWJfbsleOKHFSS4Z4jNISs2M1/view?usp=sharing) (@mdiluz FrameShift), [Google Drive](https://drive.google.com/file/d/1sWLCx3HhAOUfCNrjxSP8n4cd4InSUHKS/view?usp=sharing) (@mdiluz Idle) | Y |
