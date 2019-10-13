@@ -101,14 +101,14 @@ If you have contributed to this video project please add your preferred name to 
 | The Witcher 3: Wild Hunt | [@serjor](https://github.com/serjor) | [Firefox Send](https://send.firefox.com/download/bb91475ee4366984/#ap61U5882EI5F9Gxq7fS-g) (Expires **September 29**) | Y |
 | Thumper | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/f9140a045db3ec81/#IUFR6n2MwJEyc4J8hqObaQ) (Expires **September 21**) | Y |
 | Total War: THREE KINGDOMS | | | |
-| Two Point Hospital | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/ce0d389e76d5f9e4/#Do2Dj0k7eVUbTADTxlPjrg) (Expires **October 19**) | |
+| Two Point Hospital | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/ce0d389e76d5f9e4/#Do2Dj0k7eVUbTADTxlPjrg) (Expires **October 19**) | Y |
 | War Thunder | | | |
-| Warframe | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/247ae35a2b5edd80/#c84VpNu635EKmglhosMltw) (Expires **October 19**) | |
+| Warframe | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/247ae35a2b5edd80/#c84VpNu635EKmglhosMltw) (Expires **October 19**) | Y |
 | Wolfenstein: The New Order | [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/7f30471123076767/#Mnu0gq0Oq9ArCwpD-pOtuQ) (Expires **September 21**) | Y |
-| Wolfenstein: The Old Blood | [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/e2a4bba42e7f828f/#yTeMl-0vyUbNz7ebJpFU-Q) (Expires **October 19**) | |
+| Wolfenstein: The Old Blood | [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/e2a4bba42e7f828f/#yTeMl-0vyUbNz7ebJpFU-Q) (Expires **October 19**) | Y |
 | Wolfenstein II: The New Colossus | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d19e2191e309b82e/#qDsa6jejLa86CDPpysXHPw) (Expires **September 28**) | Y |
 | Wreckfest | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/0742151dd770fb1e/#l0gWI_0AMxs0qIL2LG_v7g) (Expires **September 13**) | Y |
-| X-Plane 11 | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/f819a0de6f49c32d/#o_1R0TNt9qvXZYi-7TJtYQ) (Expires **October 13**) | |
+| X-Plane 11 | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/f819a0de6f49c32d/#o_1R0TNt9qvXZYi-7TJtYQ) (Expires **October 13**) | Expired :( |
 | Yakuza Kiwami 2 | [@junglerobba](https://github.com/junglerobba) | [Google Drive](https://drive.google.com/open?id=1HscNVLzS0kiMqXr5dORMCZT4GxHTRM1H) (@junglerobba Ryuji Goda Fight) | Y |
 
 _* Denotes upcoming game (2020)_
