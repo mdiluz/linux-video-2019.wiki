@@ -32,8 +32,8 @@ If you have contributed to this video project please add your preferred name to 
 | ---- | ----------- | ------------ | -------- |
 | A Plague Tale: Innocence | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/6576b12c4012aa73/#UvJYOLjBo3jb82rNo1KAXA) (Expires **September 27**) | Y |
 | American Truck Simulator | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/2bef2aebe3091b4f/#JJ6i6IsasPjMWZnfLtgTnQ) (Expires **October 19**) | Y |
-| Aragami | [@mimattr](https://github.com/mimattr), [@serjor](https://github.com/serjor) | [Firefox Send](https://send.firefox.com/download/df12499addf1aab6/#1w9-BthzaJmtAAIBiKjiew) (@mimattr Nightfall, Expires **October 19**), [Firefox Send](https://send.firefox.com/download/18e83ea8e84726e7/#6z23AXaCMX97lyIt-4yEkQ) (@serjor Dragon, Expires **September 29**) | Y (mnimattr), Expired (serjor) |
-| Beat Saber | [@mimattr](https://github.com/mimattr), [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/53ee835c67c83668/#dc2RwB_o1KqRoLoalyANNg) (@mimattr, Expires **October 19**), [Firefox Send](https://send.firefox.com/download/12b94b4f3a1f29db/#SOt7eltydM1zq5TgTG8aKA) (@corben78, Expires **October 6**) | Y (mnimattr), Expired (serjor) |
+| Aragami | [@mimattr](https://github.com/mimattr), [@serjor](https://github.com/serjor) | [Firefox Send](https://send.firefox.com/download/df12499addf1aab6/#1w9-BthzaJmtAAIBiKjiew) (@mimattr Nightfall, Expires **October 19**), [Firefox Send](https://send.firefox.com/download/1d18f2c5d909a6ff/#SUzmTjZT7kIC4WPlzQkm9g) (@serjor Dragon, Expires **October 19**) | |
+| Beat Saber | [@mimattr](https://github.com/mimattr), [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/53ee835c67c83668/#dc2RwB_o1KqRoLoalyANNg) (@mimattr, Expires **October 19**), [Firefox Send](https://send.firefox.com/download/3813d31b46be2a44/#UtgIIJBmjJTPRVWcoUyBUA) (@corben78, Expires **October 19**) | |
 | Brawlout | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/dcda969c4d5b8a93/#2JxA_IR8ZN-_kMLHHNb-Hg) (Expires **September 13**) | Y |
 | Dead Cells | | | |
 | Deep Rock Galactic | | | |
@@ -108,7 +108,7 @@ If you have contributed to this video project please add your preferred name to 
 | Wolfenstein: The Old Blood | [@corben78](https://github.com/corben78) | [Firefox Send](https://send.firefox.com/download/e2a4bba42e7f828f/#yTeMl-0vyUbNz7ebJpFU-Q) (Expires **October 19**) | Y |
 | Wolfenstein II: The New Colossus | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/d19e2191e309b82e/#qDsa6jejLa86CDPpysXHPw) (Expires **September 28**) | Y |
 | Wreckfest | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/0742151dd770fb1e/#l0gWI_0AMxs0qIL2LG_v7g) (Expires **September 13**) | Y |
-| X-Plane 11 | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/f819a0de6f49c32d/#o_1R0TNt9qvXZYi-7TJtYQ) (Expires **October 13**) | Expired :( |
+| X-Plane 11 | [@mimattr](https://github.com/mimattr) | [Firefox Send](https://send.firefox.com/download/db755845037b0557/#KxHIhbpe_XGdZNerdWL65Q) (Expires **October 19**) | |
 | Yakuza Kiwami 2 | [@junglerobba](https://github.com/junglerobba) | [Google Drive](https://drive.google.com/open?id=1HscNVLzS0kiMqXr5dORMCZT4GxHTRM1H) (@junglerobba Ryuji Goda Fight) | Y |
 
 _* Denotes upcoming game (2020)_
